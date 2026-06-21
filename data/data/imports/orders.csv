@@ -1,0 +1,301 @@
+order_id,customer_id,order_date,status,payment_status,payment_method,order_value_inr,carrier,tracking_status,promised_delivery_date
+ORD-8821,CUST-1096,2026-05-16,shipped,paid,wallet,999,Ecom Express,out_for_delivery,2026-05-23
+ORD-8822,CUST-1011,2026-06-18,delivered,paid,card,4200,BlueDart,delivered,2026-06-24
+ORD-8823,CUST-1045,2026-04-02,shipped,paid,netbanking,799,XpressBees,out_for_delivery,2026-04-05
+ORD-8824,CUST-1049,2026-04-01,delivered,paid,cod,7600,DTDC,delivered,2026-04-05
+ORD-8825,CUST-1036,2026-04-29,delivered,paid,netbanking,18900,DTDC,delivered,2026-05-06
+ORD-8826,CUST-1037,2026-05-07,delivered,paid,card,799,XpressBees,delivered,2026-05-11
+ORD-8827,CUST-1052,2026-05-05,shipped,paid,upi,7600,BlueDart,delayed,2026-05-12
+ORD-8828,CUST-1100,2026-04-28,delivered,paid,card,1499,Delhivery,delivered,2026-05-01
+ORD-8829,CUST-1094,2026-04-17,delivered,paid,upi,2799,Delhivery,delivered,2026-04-24
+ORD-8830,CUST-1084,2026-05-07,delivered,paid,netbanking,999,Ecom Express,delivered,2026-05-14
+ORD-8831,CUST-1098,2026-05-26,delivered,paid,netbanking,799,DTDC,delivered,2026-06-01
+ORD-8832,CUST-1005,2026-04-05,delivered,paid,cod,1499,XpressBees,delivered,2026-04-08
+ORD-8833,CUST-1051,2026-04-15,delivered,paid,upi,15000,Delhivery,delivered,2026-04-22
+ORD-8834,CUST-1018,2026-06-17,shipped,paid,wallet,18900,Ecom Express,out_for_delivery,2026-06-24
+ORD-8835,CUST-1094,2026-05-02,delivered,paid,cod,5800,Delhivery,delivered,2026-05-07
+ORD-8836,CUST-1044,2026-04-27,shipped,paid,netbanking,5800,Delhivery,in_transit,2026-04-30
+ORD-8837,CUST-1063,2026-04-18,cancelled,refunded,card,1499,,not_shipped,2026-04-25
+ORD-8838,CUST-1040,2026-04-16,delivered,paid,card,7600,BlueDart,delivered,2026-04-21
+ORD-8839,CUST-1044,2026-05-26,processing,payment_pending,netbanking,1799,,not_shipped,2026-05-31
+ORD-8840,CUST-1072,2026-05-21,delivered,paid,upi,1299,XpressBees,delivered,2026-05-24
+ORD-8841,CUST-1001,2026-05-18,shipped,paid,upi,2799,XpressBees,out_for_delivery,2026-05-22
+ORD-8842,CUST-1008,2026-05-31,delivered,paid,wallet,15000,XpressBees,delivered,2026-06-04
+ORD-8843,CUST-1084,2026-04-21,delivered,paid,netbanking,7600,Ecom Express,delivered,2026-04-28
+ORD-8844,CUST-1029,2026-04-23,cancelled,refunded,upi,12400,,not_shipped,2026-04-27
+ORD-8845,CUST-1082,2026-05-09,delivered,paid,card,799,XpressBees,delivered,2026-05-12
+ORD-8846,CUST-1032,2026-04-16,cancelled,not_charged,wallet,2799,,not_shipped,2026-04-22
+ORD-8847,CUST-1042,2026-06-17,delivered,paid,wallet,9999,XpressBees,delivered,2026-06-24
+ORD-8848,CUST-1084,2026-06-18,cancelled,refunded,card,12400,,not_shipped,2026-06-24
+ORD-8849,CUST-1065,2026-04-10,shipped,paid,card,1299,XpressBees,delayed,2026-04-16
+ORD-8850,CUST-1008,2026-04-21,shipped,paid,netbanking,9999,Ecom Express,out_for_delivery,2026-04-26
+ORD-8851,CUST-1050,2026-05-13,delivered,paid,wallet,1799,BlueDart,delivered,2026-05-17
+ORD-8852,CUST-1063,2026-05-13,cancelled,refund_pending,netbanking,1499,,not_shipped,2026-05-19
+ORD-8853,CUST-1082,2026-05-29,shipped,paid,upi,7600,DTDC,out_for_delivery,2026-06-01
+ORD-8854,CUST-1049,2026-05-16,shipped,paid,wallet,1499,XpressBees,out_for_delivery,2026-05-22
+ORD-8855,CUST-1092,2026-06-08,delivered,paid,card,12400,Delhivery,delivered,2026-06-12
+ORD-8856,CUST-1097,2026-05-12,shipped,paid,wallet,1799,XpressBees,in_transit,2026-05-16
+ORD-8857,CUST-1051,2026-06-01,shipped,paid,netbanking,1299,XpressBees,in_transit,2026-06-08
+ORD-8858,CUST-1081,2026-04-10,returned,refunded,card,5800,Delhivery,returned,2026-04-14
+ORD-8859,CUST-1009,2026-05-16,delivered,paid,card,999,DTDC,delivered,2026-05-23
+ORD-8860,CUST-1089,2026-04-02,shipped,paid,card,999,Ecom Express,delayed,2026-04-05
+ORD-8861,CUST-1063,2026-04-22,delivered,paid,card,9999,BlueDart,delivered,2026-04-27
+ORD-8862,CUST-1047,2026-04-14,cancelled,refund_pending,cod,1499,,not_shipped,2026-04-19
+ORD-8863,CUST-1030,2026-05-01,delivered,paid,card,12400,DTDC,delivered,2026-05-05
+ORD-8864,CUST-1057,2026-04-18,delivered,paid,upi,5800,Ecom Express,delivered,2026-04-22
+ORD-8865,CUST-1045,2026-05-17,processing,paid,upi,3200,,not_shipped,2026-05-23
+ORD-8866,CUST-1021,2026-05-31,delivered,paid,upi,2299,Delhivery,delivered,2026-06-04
+ORD-8867,CUST-1084,2026-06-17,shipped,paid,netbanking,799,Ecom Express,out_for_delivery,2026-06-23
+ORD-8868,CUST-1005,2026-05-07,delivered,paid,upi,7600,Ecom Express,delivered,2026-05-10
+ORD-8869,CUST-1082,2026-05-28,shipped,paid,netbanking,5800,Delhivery,in_transit,2026-05-31
+ORD-8870,CUST-1019,2026-05-13,delivered,paid,upi,999,XpressBees,delivered,2026-05-16
+ORD-8871,CUST-1020,2026-04-18,delivered,paid,netbanking,2799,BlueDart,delivered,2026-04-24
+ORD-8872,CUST-1026,2026-06-10,processing,payment_pending,netbanking,15000,,not_shipped,2026-06-15
+ORD-8873,CUST-1011,2026-04-03,cancelled,refunded,wallet,2299,,not_shipped,2026-04-06
+ORD-8874,CUST-1020,2026-04-18,delivered,paid,cod,1499,DTDC,delivered,2026-04-22
+ORD-8875,CUST-1010,2026-06-02,cancelled,payment_failed,cod,5800,,not_shipped,2026-06-07
+ORD-8876,CUST-1038,2026-06-17,delivered,paid,upi,2299,BlueDart,delivered,2026-06-22
+ORD-8877,CUST-1095,2026-04-08,delivered,paid,wallet,12400,XpressBees,delivered,2026-04-12
+ORD-8878,CUST-1045,2026-04-26,shipped,paid,wallet,18900,DTDC,in_transit,2026-05-02
+ORD-8879,CUST-1083,2026-04-26,delivered,paid,netbanking,799,Delhivery,delivered,2026-05-03
+ORD-8880,CUST-1013,2026-05-08,delivered,paid,wallet,7600,Delhivery,delivered,2026-05-12
+ORD-8881,CUST-1066,2026-04-01,returned,refunded,upi,999,BlueDart,returned,2026-04-08
+ORD-8882,CUST-1057,2026-05-13,delivered,paid,cod,18900,DTDC,delivered,2026-05-18
+ORD-8883,CUST-1007,2026-04-01,delivered,paid,netbanking,799,Ecom Express,delivered,2026-04-04
+ORD-8884,CUST-1019,2026-06-11,delivered,paid,netbanking,799,Ecom Express,delivered,2026-06-17
+ORD-8885,CUST-1062,2026-04-28,delivered,paid,upi,2299,BlueDart,delivered,2026-05-02
+ORD-8886,CUST-1028,2026-05-12,delivered,paid,card,3200,XpressBees,delivered,2026-05-18
+ORD-8887,CUST-1040,2026-06-17,delivered,paid,netbanking,999,Delhivery,delivered,2026-06-23
+ORD-8888,CUST-1006,2026-05-31,cancelled,payment_failed,cod,18900,,not_shipped,2026-06-07
+ORD-8889,CUST-1044,2026-06-18,processing,payment_pending,card,2799,,not_shipped,2026-06-25
+ORD-8890,CUST-1047,2026-05-08,returned,refunded,wallet,1299,Delhivery,returned,2026-05-15
+ORD-8891,CUST-1010,2026-05-03,cancelled,payment_failed,wallet,5800,,not_shipped,2026-05-09
+ORD-8892,CUST-1012,2026-05-21,shipped,paid,upi,7600,BlueDart,delayed,2026-05-25
+ORD-8893,CUST-1005,2026-04-19,processing,payment_pending,wallet,7600,,not_shipped,2026-04-24
+ORD-8894,CUST-1053,2026-05-01,cancelled,refunded,card,999,,not_shipped,2026-05-08
+ORD-8895,CUST-1069,2026-05-20,shipped,paid,upi,4200,Ecom Express,out_for_delivery,2026-05-26
+ORD-8896,CUST-1010,2026-05-02,delivered,paid,netbanking,4200,Delhivery,delivered,2026-05-07
+ORD-8897,CUST-1051,2026-06-12,delivered,paid,upi,999,Ecom Express,delivered,2026-06-16
+ORD-8898,CUST-1008,2026-04-26,processing,paid,wallet,5800,,not_shipped,2026-05-03
+ORD-8899,CUST-1049,2026-06-06,cancelled,not_charged,netbanking,1299,,not_shipped,2026-06-10
+ORD-8900,CUST-1076,2026-04-30,delivered,paid,card,2799,BlueDart,delivered,2026-05-05
+ORD-8901,CUST-1003,2026-04-17,shipped,paid,netbanking,3200,DTDC,delayed,2026-04-24
+ORD-8902,CUST-1002,2026-05-01,processing,paid,netbanking,18900,,not_shipped,2026-05-05
+ORD-8903,CUST-1055,2026-06-07,delivered,paid,cod,799,DTDC,delivered,2026-06-13
+ORD-8904,CUST-1031,2026-06-09,delivered,paid,netbanking,15000,DTDC,delivered,2026-06-13
+ORD-8905,CUST-1069,2026-05-22,returned,refunded,upi,15000,DTDC,returned,2026-05-29
+ORD-8906,CUST-1057,2026-04-04,delivered,paid,wallet,2299,Delhivery,delivered,2026-04-08
+ORD-8907,CUST-1062,2026-04-17,delivered,paid,upi,4200,DTDC,delivered,2026-04-20
+ORD-8908,CUST-1015,2026-06-05,shipped,paid,netbanking,9999,DTDC,delayed,2026-06-10
+ORD-8909,CUST-1086,2026-04-09,delivered,paid,cod,3200,Delhivery,delivered,2026-04-16
+ORD-8910,CUST-1076,2026-04-01,delivered,paid,wallet,999,DTDC,delivered,2026-04-07
+ORD-8911,CUST-1038,2026-05-14,shipped,paid,netbanking,3200,DTDC,in_transit,2026-05-17
+ORD-8912,CUST-1067,2026-05-01,cancelled,not_charged,upi,12400,,not_shipped,2026-05-06
+ORD-8913,CUST-1052,2026-04-20,processing,payment_pending,cod,1499,,not_shipped,2026-04-24
+ORD-8914,CUST-1079,2026-05-23,cancelled,not_charged,cod,3200,,not_shipped,2026-05-28
+ORD-8915,CUST-1063,2026-05-01,delivered,paid,wallet,1799,DTDC,delivered,2026-05-06
+ORD-8916,CUST-1009,2026-04-09,delivered,paid,netbanking,2799,BlueDart,delivered,2026-04-15
+ORD-8917,CUST-1008,2026-05-13,delivered,paid,upi,1799,BlueDart,delivered,2026-05-20
+ORD-8918,CUST-1054,2026-05-03,delivered,paid,cod,9999,BlueDart,delivered,2026-05-07
+ORD-8919,CUST-1080,2026-06-09,delivered,paid,cod,1799,Ecom Express,delivered,2026-06-16
+ORD-8920,CUST-1031,2026-06-01,processing,paid,netbanking,3200,,not_shipped,2026-06-04
+ORD-8921,CUST-1015,2026-04-10,processing,payment_pending,card,18900,,not_shipped,2026-04-14
+ORD-8922,CUST-1080,2026-05-03,delivered,paid,upi,999,Delhivery,delivered,2026-05-06
+ORD-8923,CUST-1090,2026-05-03,delivered,paid,netbanking,18900,BlueDart,delivered,2026-05-06
+ORD-8924,CUST-1060,2026-04-02,cancelled,not_charged,upi,1799,,not_shipped,2026-04-06
+ORD-8925,CUST-1070,2026-06-02,delivered,paid,upi,15000,XpressBees,delivered,2026-06-09
+ORD-8926,CUST-1021,2026-06-06,delivered,paid,upi,1299,Ecom Express,delivered,2026-06-11
+ORD-8927,CUST-1074,2026-05-31,cancelled,refund_pending,card,999,,not_shipped,2026-06-04
+ORD-8928,CUST-1046,2026-05-10,shipped,paid,wallet,1499,XpressBees,in_transit,2026-05-16
+ORD-8929,CUST-1040,2026-06-02,delivered,paid,upi,18900,Ecom Express,delivered,2026-06-05
+ORD-8930,CUST-1044,2026-04-21,delivered,paid,wallet,4200,Delhivery,delivered,2026-04-27
+ORD-8931,CUST-1065,2026-04-29,delivered,paid,card,1799,DTDC,delivered,2026-05-06
+ORD-8932,CUST-1096,2026-05-02,shipped,paid,cod,1299,Ecom Express,delayed,2026-05-05
+ORD-8933,CUST-1014,2026-06-18,cancelled,not_charged,netbanking,1299,,not_shipped,2026-06-23
+ORD-8934,CUST-1034,2026-06-02,delivered,paid,upi,1299,BlueDart,delivered,2026-06-06
+ORD-8935,CUST-1087,2026-05-07,delivered,paid,card,12400,Ecom Express,delivered,2026-05-10
+ORD-8936,CUST-1074,2026-04-24,cancelled,not_charged,wallet,2299,,not_shipped,2026-04-29
+ORD-8937,CUST-1003,2026-05-30,cancelled,not_charged,cod,5800,,not_shipped,2026-06-05
+ORD-8938,CUST-1083,2026-04-06,delivered,paid,netbanking,799,Ecom Express,delivered,2026-04-12
+ORD-8939,CUST-1026,2026-05-29,delivered,paid,cod,12400,Delhivery,delivered,2026-06-02
+ORD-8940,CUST-1001,2026-06-06,delivered,paid,upi,9999,XpressBees,delivered,2026-06-11
+ORD-8941,CUST-1023,2026-04-29,shipped,paid,cod,1799,Ecom Express,delayed,2026-05-06
+ORD-8942,CUST-1098,2026-04-15,cancelled,refunded,card,7600,,not_shipped,2026-04-22
+ORD-8943,CUST-1074,2026-05-02,processing,paid,card,7600,,not_shipped,2026-05-07
+ORD-8944,CUST-1030,2026-04-22,returned,refunded,wallet,999,Delhivery,returned,2026-04-25
+ORD-8945,CUST-1006,2026-04-28,processing,payment_pending,cod,2799,,not_shipped,2026-05-04
+ORD-8946,CUST-1084,2026-05-03,cancelled,payment_failed,wallet,2299,,not_shipped,2026-05-06
+ORD-8947,CUST-1047,2026-04-28,delivered,paid,upi,5800,Delhivery,delivered,2026-05-04
+ORD-8948,CUST-1050,2026-05-04,delivered,paid,cod,1799,Ecom Express,delivered,2026-05-09
+ORD-8949,CUST-1092,2026-05-19,cancelled,refunded,upi,9999,,not_shipped,2026-05-24
+ORD-8950,CUST-1040,2026-04-06,delivered,paid,cod,15000,Ecom Express,delivered,2026-04-13
+ORD-8951,CUST-1004,2026-06-02,cancelled,refunded,upi,12400,,not_shipped,2026-06-08
+ORD-8952,CUST-1006,2026-05-31,shipped,paid,wallet,1299,XpressBees,out_for_delivery,2026-06-03
+ORD-8953,CUST-1037,2026-05-27,delivered,paid,card,4200,Delhivery,delivered,2026-06-01
+ORD-8954,CUST-1046,2026-06-05,delivered,paid,netbanking,999,Ecom Express,delivered,2026-06-09
+ORD-8955,CUST-1048,2026-05-02,shipped,paid,upi,15000,DTDC,in_transit,2026-05-07
+ORD-8956,CUST-1034,2026-04-06,delivered,paid,card,5800,DTDC,delivered,2026-04-13
+ORD-8957,CUST-1037,2026-04-30,shipped,paid,wallet,2799,DTDC,in_transit,2026-05-06
+ORD-8958,CUST-1022,2026-06-17,delivered,paid,upi,3200,XpressBees,delivered,2026-06-22
+ORD-8959,CUST-1086,2026-05-20,delivered,paid,cod,18900,XpressBees,delivered,2026-05-24
+ORD-8960,CUST-1017,2026-05-27,shipped,paid,cod,799,DTDC,in_transit,2026-05-31
+ORD-8961,CUST-1022,2026-05-09,shipped,paid,upi,18900,Delhivery,in_transit,2026-05-13
+ORD-8962,CUST-1017,2026-05-11,shipped,paid,wallet,3200,BlueDart,in_transit,2026-05-14
+ORD-8963,CUST-1073,2026-05-18,delivered,paid,upi,15000,XpressBees,delivered,2026-05-25
+ORD-8964,CUST-1031,2026-04-01,delivered,paid,wallet,9999,Delhivery,delivered,2026-04-06
+ORD-8965,CUST-1024,2026-05-23,cancelled,refund_pending,upi,1499,,not_shipped,2026-05-27
+ORD-8966,CUST-1025,2026-05-04,returned,refund_pending,netbanking,18900,DTDC,returned,2026-05-11
+ORD-8967,CUST-1041,2026-04-27,returned,refunded,card,12400,XpressBees,returned,2026-05-01
+ORD-8968,CUST-1019,2026-04-08,delivered,paid,netbanking,2799,Ecom Express,delivered,2026-04-15
+ORD-8969,CUST-1095,2026-05-09,delivered,paid,cod,4200,XpressBees,delivered,2026-05-12
+ORD-8970,CUST-1070,2026-05-01,shipped,paid,netbanking,999,DTDC,in_transit,2026-05-04
+ORD-8971,CUST-1097,2026-04-06,delivered,paid,wallet,799,XpressBees,delivered,2026-04-09
+ORD-8972,CUST-1023,2026-05-10,processing,payment_pending,card,9999,,not_shipped,2026-05-14
+ORD-8973,CUST-1011,2026-06-06,returned,refunded,cod,15000,Ecom Express,returned,2026-06-13
+ORD-8974,CUST-1085,2026-04-04,delivered,paid,upi,18900,XpressBees,delivered,2026-04-11
+ORD-8975,CUST-1026,2026-05-11,delivered,paid,netbanking,4200,Delhivery,delivered,2026-05-16
+ORD-8976,CUST-1066,2026-04-05,processing,paid,cod,15000,,not_shipped,2026-04-08
+ORD-8977,CUST-1078,2026-05-06,shipped,paid,upi,2799,DTDC,out_for_delivery,2026-05-10
+ORD-8978,CUST-1007,2026-05-17,shipped,paid,wallet,999,XpressBees,delayed,2026-05-20
+ORD-8979,CUST-1026,2026-05-22,returned,refund_pending,netbanking,1799,DTDC,returned,2026-05-27
+ORD-8980,CUST-1100,2026-05-08,delivered,paid,upi,18900,XpressBees,delivered,2026-05-14
+ORD-8981,CUST-1023,2026-06-04,delivered,paid,card,3200,BlueDart,delivered,2026-06-09
+ORD-8982,CUST-1042,2026-06-10,delivered,paid,card,9999,XpressBees,delivered,2026-06-15
+ORD-8983,CUST-1074,2026-05-26,returned,refund_pending,wallet,999,XpressBees,returned,2026-06-01
+ORD-8984,CUST-1013,2026-04-23,cancelled,refund_pending,cod,1299,,not_shipped,2026-04-26
+ORD-8985,CUST-1056,2026-04-30,returned,refunded,netbanking,1499,XpressBees,returned,2026-05-03
+ORD-8986,CUST-1055,2026-06-11,cancelled,refunded,card,1499,,not_shipped,2026-06-17
+ORD-8987,CUST-1086,2026-06-15,shipped,paid,netbanking,2299,Ecom Express,out_for_delivery,2026-06-21
+ORD-8988,CUST-1029,2026-04-20,delivered,paid,card,12400,XpressBees,delivered,2026-04-25
+ORD-8989,CUST-1044,2026-05-13,delivered,paid,upi,2299,DTDC,delivered,2026-05-20
+ORD-8990,CUST-1046,2026-04-28,delivered,paid,wallet,4200,XpressBees,delivered,2026-05-04
+ORD-8991,CUST-1008,2026-04-15,delivered,paid,cod,4200,Ecom Express,delivered,2026-04-18
+ORD-8992,CUST-1007,2026-05-21,shipped,paid,card,18900,XpressBees,in_transit,2026-05-24
+ORD-8993,CUST-1053,2026-05-29,shipped,paid,netbanking,15000,XpressBees,in_transit,2026-06-04
+ORD-8994,CUST-1082,2026-05-26,cancelled,refunded,wallet,7600,,not_shipped,2026-06-02
+ORD-8995,CUST-1010,2026-06-02,delivered,paid,cod,5800,BlueDart,delivered,2026-06-07
+ORD-8996,CUST-1055,2026-06-12,shipped,paid,wallet,1799,Ecom Express,in_transit,2026-06-18
+ORD-8997,CUST-1054,2026-05-20,processing,paid,cod,15000,,not_shipped,2026-05-25
+ORD-8998,CUST-1003,2026-04-28,delivered,paid,cod,9999,Delhivery,delivered,2026-05-01
+ORD-8999,CUST-1049,2026-06-04,processing,payment_pending,upi,3200,,not_shipped,2026-06-10
+ORD-9000,CUST-1007,2026-05-22,delivered,paid,cod,2299,XpressBees,delivered,2026-05-26
+ORD-9001,CUST-1087,2026-05-30,delivered,paid,wallet,7600,Delhivery,delivered,2026-06-03
+ORD-9002,CUST-1014,2026-05-19,delivered,paid,cod,4200,XpressBees,delivered,2026-05-25
+ORD-9003,CUST-1082,2026-06-09,shipped,paid,card,4200,Ecom Express,out_for_delivery,2026-06-12
+ORD-9004,CUST-1066,2026-04-27,delivered,paid,netbanking,5800,Ecom Express,delivered,2026-05-01
+ORD-9005,CUST-1070,2026-05-22,shipped,paid,upi,1799,Delhivery,in_transit,2026-05-25
+ORD-9006,CUST-1082,2026-04-08,shipped,paid,cod,1299,Delhivery,in_transit,2026-04-12
+ORD-9007,CUST-1013,2026-05-20,delivered,paid,cod,799,Ecom Express,delivered,2026-05-27
+ORD-9008,CUST-1060,2026-04-28,shipped,paid,netbanking,1299,Ecom Express,delayed,2026-05-02
+ORD-9009,CUST-1072,2026-04-04,shipped,paid,upi,4200,Ecom Express,delayed,2026-04-07
+ORD-9010,CUST-1042,2026-06-02,processing,paid,wallet,9999,,not_shipped,2026-06-09
+ORD-9011,CUST-1029,2026-05-22,cancelled,refund_pending,wallet,999,,not_shipped,2026-05-27
+ORD-9012,CUST-1097,2026-06-02,shipped,paid,wallet,12400,XpressBees,delayed,2026-06-08
+ORD-9013,CUST-1069,2026-06-18,processing,payment_pending,netbanking,1299,,not_shipped,2026-06-21
+ORD-9014,CUST-1059,2026-05-10,delivered,paid,wallet,18900,Delhivery,delivered,2026-05-13
+ORD-9015,CUST-1005,2026-06-02,delivered,paid,netbanking,15000,BlueDart,delivered,2026-06-05
+ORD-9016,CUST-1068,2026-05-30,delivered,paid,netbanking,799,DTDC,delivered,2026-06-02
+ORD-9017,CUST-1094,2026-06-08,shipped,paid,cod,2799,XpressBees,in_transit,2026-06-11
+ORD-9018,CUST-1028,2026-05-29,cancelled,not_charged,card,12400,,not_shipped,2026-06-02
+ORD-9019,CUST-1016,2026-05-13,delivered,paid,cod,12400,BlueDart,delivered,2026-05-18
+ORD-9020,CUST-1057,2026-04-12,delivered,paid,wallet,2299,Ecom Express,delivered,2026-04-17
+ORD-9021,CUST-1039,2026-05-16,shipped,paid,upi,7600,BlueDart,delayed,2026-05-20
+ORD-9022,CUST-1062,2026-06-06,cancelled,refund_pending,card,15000,,not_shipped,2026-06-13
+ORD-9023,CUST-1010,2026-04-23,cancelled,not_charged,upi,4200,,not_shipped,2026-04-26
+ORD-9024,CUST-1059,2026-06-14,cancelled,payment_failed,card,7600,,not_shipped,2026-06-21
+ORD-9025,CUST-1034,2026-06-11,delivered,paid,upi,1799,DTDC,delivered,2026-06-17
+ORD-9026,CUST-1072,2026-05-06,delivered,paid,card,5800,Ecom Express,delivered,2026-05-10
+ORD-9027,CUST-1066,2026-06-02,cancelled,refund_pending,wallet,5800,,not_shipped,2026-06-08
+ORD-9028,CUST-1054,2026-05-03,processing,payment_pending,netbanking,12400,,not_shipped,2026-05-10
+ORD-9029,CUST-1096,2026-05-28,shipped,paid,netbanking,2299,Delhivery,in_transit,2026-05-31
+ORD-9030,CUST-1088,2026-06-15,delivered,paid,wallet,1799,BlueDart,delivered,2026-06-18
+ORD-9031,CUST-1006,2026-04-25,returned,refunded,card,4200,XpressBees,returned,2026-04-30
+ORD-9032,CUST-1062,2026-04-14,shipped,paid,card,7600,Ecom Express,in_transit,2026-04-17
+ORD-9033,CUST-1049,2026-04-26,delivered,paid,wallet,5800,Ecom Express,delivered,2026-05-02
+ORD-9034,CUST-1016,2026-06-15,delivered,paid,wallet,1299,XpressBees,delivered,2026-06-19
+ORD-9035,CUST-1021,2026-05-26,shipped,paid,card,799,Delhivery,delayed,2026-06-02
+ORD-9036,CUST-1011,2026-04-03,shipped,paid,netbanking,2799,Ecom Express,delayed,2026-04-06
+ORD-9037,CUST-1008,2026-05-08,returned,refunded,card,15000,BlueDart,returned,2026-05-11
+ORD-9038,CUST-1026,2026-05-04,returned,refunded,cod,18900,BlueDart,returned,2026-05-08
+ORD-9039,CUST-1091,2026-05-14,delivered,paid,card,2799,Delhivery,delivered,2026-05-21
+ORD-9040,CUST-1038,2026-04-16,cancelled,payment_failed,netbanking,1299,,not_shipped,2026-04-22
+ORD-9041,CUST-1057,2026-04-25,delivered,paid,card,15000,XpressBees,delivered,2026-05-01
+ORD-9042,CUST-1032,2026-05-16,delivered,paid,wallet,1499,Delhivery,delivered,2026-05-21
+ORD-9043,CUST-1062,2026-04-26,cancelled,refunded,netbanking,9999,,not_shipped,2026-05-02
+ORD-9044,CUST-1013,2026-04-26,delivered,paid,netbanking,4200,Delhivery,delivered,2026-04-29
+ORD-9045,CUST-1083,2026-06-03,returned,refunded,upi,799,DTDC,returned,2026-06-10
+ORD-9046,CUST-1049,2026-04-25,shipped,paid,netbanking,15000,Delhivery,out_for_delivery,2026-05-01
+ORD-9047,CUST-1042,2026-04-17,delivered,paid,netbanking,2799,XpressBees,delivered,2026-04-23
+ORD-9048,CUST-1063,2026-04-08,cancelled,refund_pending,card,2299,,not_shipped,2026-04-11
+ORD-9049,CUST-1014,2026-04-26,cancelled,refunded,card,3200,,not_shipped,2026-05-02
+ORD-9050,CUST-1057,2026-05-16,shipped,paid,upi,2299,Ecom Express,out_for_delivery,2026-05-22
+ORD-9051,CUST-1078,2026-06-02,processing,paid,cod,799,,not_shipped,2026-06-09
+ORD-9052,CUST-1083,2026-06-18,delivered,paid,wallet,2299,XpressBees,delivered,2026-06-23
+ORD-9053,CUST-1081,2026-06-15,shipped,paid,netbanking,1299,Ecom Express,out_for_delivery,2026-06-21
+ORD-9054,CUST-1045,2026-04-04,shipped,paid,cod,7600,Delhivery,delayed,2026-04-11
+ORD-9055,CUST-1084,2026-04-29,shipped,paid,cod,1499,BlueDart,out_for_delivery,2026-05-02
+ORD-9056,CUST-1097,2026-04-05,delivered,paid,upi,12400,BlueDart,delivered,2026-04-09
+ORD-9057,CUST-1035,2026-05-14,shipped,paid,wallet,18900,Delhivery,delayed,2026-05-19
+ORD-9058,CUST-1012,2026-05-31,shipped,paid,wallet,2799,BlueDart,out_for_delivery,2026-06-07
+ORD-9059,CUST-1015,2026-04-13,delivered,paid,card,12400,Ecom Express,delivered,2026-04-19
+ORD-9060,CUST-1065,2026-04-01,shipped,paid,card,799,BlueDart,out_for_delivery,2026-04-07
+ORD-9061,CUST-1028,2026-05-07,cancelled,payment_failed,wallet,1299,,not_shipped,2026-05-10
+ORD-9062,CUST-1067,2026-04-01,delivered,paid,wallet,1299,BlueDart,delivered,2026-04-08
+ORD-9063,CUST-1097,2026-06-07,shipped,paid,upi,7600,Delhivery,delayed,2026-06-11
+ORD-9064,CUST-1085,2026-04-20,returned,refund_pending,wallet,799,XpressBees,returned,2026-04-26
+ORD-9065,CUST-1035,2026-04-26,shipped,paid,wallet,9999,DTDC,out_for_delivery,2026-05-01
+ORD-9066,CUST-1087,2026-04-12,processing,payment_pending,card,15000,,not_shipped,2026-04-17
+ORD-9067,CUST-1015,2026-04-20,cancelled,not_charged,cod,7600,,not_shipped,2026-04-24
+ORD-9068,CUST-1057,2026-06-14,delivered,paid,cod,999,Ecom Express,delivered,2026-06-17
+ORD-9069,CUST-1044,2026-04-01,shipped,paid,netbanking,18900,BlueDart,out_for_delivery,2026-04-07
+ORD-9070,CUST-1051,2026-06-17,delivered,paid,wallet,2799,XpressBees,delivered,2026-06-22
+ORD-9071,CUST-1070,2026-04-19,delivered,paid,card,9999,Ecom Express,delivered,2026-04-23
+ORD-9072,CUST-1091,2026-05-31,returned,refund_pending,netbanking,1499,DTDC,returned,2026-06-04
+ORD-9073,CUST-1088,2026-05-03,shipped,paid,netbanking,1799,Ecom Express,delayed,2026-05-10
+ORD-9074,CUST-1005,2026-06-15,cancelled,payment_failed,upi,5800,,not_shipped,2026-06-20
+ORD-9075,CUST-1100,2026-05-21,cancelled,payment_failed,netbanking,1799,,not_shipped,2026-05-27
+ORD-9076,CUST-1037,2026-04-27,delivered,paid,wallet,1299,Delhivery,delivered,2026-04-30
+ORD-9077,CUST-1038,2026-05-23,delivered,paid,cod,1299,XpressBees,delivered,2026-05-29
+ORD-9078,CUST-1003,2026-06-04,returned,refund_pending,card,999,Ecom Express,returned,2026-06-11
+ORD-9079,CUST-1061,2026-05-11,delivered,paid,card,5800,BlueDart,delivered,2026-05-18
+ORD-9080,CUST-1001,2026-05-18,processing,paid,card,1799,,not_shipped,2026-05-24
+ORD-9081,CUST-1023,2026-05-27,delivered,paid,card,5800,BlueDart,delivered,2026-06-02
+ORD-9082,CUST-1003,2026-04-13,processing,payment_pending,card,15000,,not_shipped,2026-04-20
+ORD-9083,CUST-1042,2026-04-25,delivered,paid,wallet,2299,DTDC,delivered,2026-04-28
+ORD-9084,CUST-1010,2026-04-19,processing,payment_pending,netbanking,2799,,not_shipped,2026-04-23
+ORD-9085,CUST-1050,2026-05-06,delivered,paid,wallet,2299,BlueDart,delivered,2026-05-13
+ORD-9086,CUST-1058,2026-04-22,cancelled,refund_pending,netbanking,12400,,not_shipped,2026-04-27
+ORD-9087,CUST-1063,2026-04-18,returned,refunded,netbanking,1299,XpressBees,returned,2026-04-24
+ORD-9088,CUST-1054,2026-05-12,delivered,paid,cod,12400,Ecom Express,delivered,2026-05-17
+ORD-9089,CUST-1019,2026-06-15,processing,payment_pending,cod,7600,,not_shipped,2026-06-22
+ORD-9090,CUST-1049,2026-05-04,cancelled,not_charged,netbanking,5800,,not_shipped,2026-05-11
+ORD-9091,CUST-1068,2026-04-12,delivered,paid,card,18900,Delhivery,delivered,2026-04-18
+ORD-9092,CUST-1091,2026-04-17,processing,paid,upi,18900,,not_shipped,2026-04-24
+ORD-9093,CUST-1036,2026-04-07,processing,paid,wallet,9999,,not_shipped,2026-04-11
+ORD-9094,CUST-1091,2026-04-15,delivered,paid,card,7600,DTDC,delivered,2026-04-21
+ORD-9095,CUST-1044,2026-06-08,delivered,paid,card,15000,BlueDart,delivered,2026-06-15
+ORD-9096,CUST-1085,2026-05-27,processing,paid,cod,2299,,not_shipped,2026-05-31
+ORD-9097,CUST-1068,2026-06-01,delivered,paid,cod,1799,DTDC,delivered,2026-06-06
+ORD-9098,CUST-1070,2026-04-07,shipped,paid,wallet,1299,DTDC,out_for_delivery,2026-04-14
+ORD-9099,CUST-1043,2026-04-11,shipped,paid,netbanking,2799,BlueDart,in_transit,2026-04-16
+ORD-9100,CUST-1041,2026-05-03,delivered,paid,card,1799,DTDC,delivered,2026-05-09
+ORD-9101,CUST-1048,2026-05-10,delivered,paid,netbanking,4200,XpressBees,delivered,2026-05-16
+ORD-9102,CUST-1084,2026-06-11,delivered,paid,card,799,Ecom Express,delivered,2026-06-14
+ORD-9103,CUST-1004,2026-05-13,cancelled,refund_pending,upi,3200,,not_shipped,2026-05-18
+ORD-9104,CUST-1056,2026-04-07,returned,refund_pending,cod,2799,BlueDart,returned,2026-04-14
+ORD-9105,CUST-1029,2026-04-29,delivered,paid,cod,999,Delhivery,delivered,2026-05-06
+ORD-9106,CUST-1088,2026-04-21,delivered,paid,upi,2299,DTDC,delivered,2026-04-27
+ORD-9107,CUST-1058,2026-04-26,shipped,paid,wallet,18900,Delhivery,in_transit,2026-04-29
+ORD-9108,CUST-1085,2026-04-09,cancelled,refund_pending,cod,15000,,not_shipped,2026-04-15
+ORD-9109,CUST-1015,2026-06-09,shipped,paid,netbanking,9999,XpressBees,delayed,2026-06-16
+ORD-9110,CUST-1095,2026-05-05,delivered,paid,wallet,5800,DTDC,delivered,2026-05-10
+ORD-9111,CUST-1085,2026-05-14,cancelled,refunded,wallet,999,,not_shipped,2026-05-19
+ORD-9112,CUST-1053,2026-05-26,delivered,paid,card,7600,XpressBees,delivered,2026-05-29
+ORD-9113,CUST-1077,2026-06-01,delivered,paid,cod,799,BlueDart,delivered,2026-06-08
+ORD-9114,CUST-1055,2026-04-01,delivered,paid,wallet,799,XpressBees,delivered,2026-04-06
+ORD-9115,CUST-1063,2026-06-06,delivered,paid,cod,9999,DTDC,delivered,2026-06-10
+ORD-9116,CUST-1023,2026-05-02,shipped,paid,card,18900,Ecom Express,in_transit,2026-05-05
+ORD-9117,CUST-1061,2026-04-01,processing,payment_pending,netbanking,2799,,not_shipped,2026-04-05
+ORD-9118,CUST-1002,2026-04-30,delivered,paid,cod,7600,DTDC,delivered,2026-05-03
+ORD-9119,CUST-1092,2026-04-14,delivered,paid,upi,1299,DTDC,delivered,2026-04-19
+ORD-9120,CUST-1061,2026-05-25,delivered,paid,cod,799,DTDC,delivered,2026-05-30

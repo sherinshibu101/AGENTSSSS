@@ -1,0 +1,201 @@
+ticket_id,customer_id,order_id,category,priority,status,created_at,resolved_at,resolution
+TKT-2001,CUST-1008,ORD-8842,wrong_item,high,open,2026-06-07T18:15:00Z,,
+TKT-2002,CUST-1097,ORD-9056,missing_delivery,high,resolved,2026-04-09T19:30:00Z,2026-04-12T04:30:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2003,CUST-1080,ORD-8919,privacy_complaint,high,resolved,2026-06-10T14:30:00Z,2026-06-11T06:30:00Z,Privacy request forwarded to DPO
+TKT-2004,CUST-1063,ORD-8837,refund_delay,medium,escalated,2026-04-28T12:00:00Z,,Sent for supervisor approval
+TKT-2005,CUST-1031,ORD-8920,delayed_delivery,medium,resolved,2026-06-11T17:15:00Z,2026-06-12T23:15:00Z,Carrier delay explained
+TKT-2006,CUST-1072,ORD-9026,wrong_item,medium,resolved,2026-05-11T13:00:00Z,2026-05-12T12:00:00Z,Return label issued
+TKT-2007,CUST-1084,ORD-8830,damaged_item,medium,resolved,2026-05-13T17:00:00Z,2026-05-16T00:00:00Z,Refund approved for damaged item
+TKT-2008,CUST-1045,ORD-8823,delayed_delivery,medium,open,2026-04-06T18:45:00Z,,
+TKT-2009,CUST-1057,ORD-8906,wrong_item,low,resolved,2026-04-05T18:30:00Z,2026-04-08T09:30:00Z,Correct item replacement created
+TKT-2010,CUST-1023,ORD-9081,damaged_item,low,resolved,2026-06-01T15:30:00Z,2026-06-03T20:30:00Z,Return pickup arranged
+TKT-2011,CUST-1030,ORD-8944,refund_delay,low,resolved,2026-04-28T19:45:00Z,2026-04-30T02:45:00Z,Bank reference number shared
+TKT-2012,CUST-1055,ORD-9114,wrong_item,medium,open,2026-04-06T18:15:00Z,,
+TKT-2013,CUST-1049,ORD-8854,account_takeover,high,resolved,2026-05-23T11:45:00Z,2026-05-23T17:45:00Z,Sent for human security approval
+TKT-2014,CUST-1002,ORD-9118,privacy_complaint,high,resolved,2026-05-09T18:15:00Z,2026-05-10T04:15:00Z,Privacy request forwarded to DPO
+TKT-2015,CUST-1013,ORD-8880,wrong_item,medium,resolved,2026-05-16T12:15:00Z,2026-05-18T13:15:00Z,Correct item replacement created
+TKT-2016,CUST-1021,ORD-8866,wrong_item,medium,escalated,2026-06-06T15:30:00Z,,Escalated to specialist queue
+TKT-2017,CUST-1085,ORD-9111,refund_delay,medium,escalated,2026-05-18T17:30:00Z,,Escalated to specialist queue
+TKT-2018,CUST-1066,ORD-9027,duplicate_payment,medium,open,2026-06-07T20:45:00Z,,
+TKT-2019,CUST-1049,ORD-8824,damaged_item,medium,resolved,2026-04-03T11:15:00Z,2026-04-05T19:15:00Z,Refund approved for damaged item
+TKT-2020,CUST-1091,ORD-9094,privacy_complaint,high,open,2026-04-18T15:30:00Z,,
+TKT-2021,CUST-1042,ORD-9010,account_takeover,high,open,2026-06-07T08:45:00Z,,
+TKT-2022,CUST-1061,ORD-9120,wrong_item,low,resolved,2026-06-01T14:45:00Z,2026-06-03T08:45:00Z,Correct item replacement created
+TKT-2023,CUST-1031,ORD-8964,account_takeover,high,resolved,2026-04-03T11:15:00Z,2026-04-05T21:15:00Z,Account recovery and security review initiated
+TKT-2024,CUST-1061,ORD-9120,missing_delivery,high,resolved,2026-06-02T15:45:00Z,2026-06-05T12:45:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2025,CUST-1084,ORD-9055,coupon_failure,medium,resolved,2026-05-02T16:15:00Z,2026-05-05T15:15:00Z,Coupon reissued
+TKT-2026,CUST-1042,ORD-9010,delayed_delivery,medium,resolved,2026-06-03T08:15:00Z,2026-06-05T01:15:00Z,Delivery ETA updated
+TKT-2027,CUST-1096,ORD-8932,account_takeover,high,resolved,2026-05-12T11:15:00Z,2026-05-12T18:15:00Z,Sent for human security approval
+TKT-2028,CUST-1015,ORD-8908,delayed_delivery,high,open,2026-06-11T19:00:00Z,,
+TKT-2029,CUST-1054,ORD-8997,coupon_failure,medium,resolved,2026-05-30T16:45:00Z,2026-06-01T01:45:00Z,Loyalty points adjusted
+TKT-2030,CUST-1010,ORD-8896,damaged_item,low,resolved,2026-05-07T12:45:00Z,2026-05-08T05:45:00Z,Replacement approved after photo review
+TKT-2031,CUST-1062,ORD-9043,refund_delay,medium,resolved,2026-04-29T08:15:00Z,2026-04-30T10:15:00Z,Refund status confirmed
+TKT-2032,CUST-1070,ORD-9071,privacy_complaint,high,resolved,2026-04-23T09:00:00Z,2026-04-24T16:00:00Z,Data access request logged
+TKT-2033,CUST-1006,ORD-8945,delayed_delivery,high,resolved,2026-05-04T19:00:00Z,2026-05-05T04:00:00Z,Carrier delay explained
+TKT-2034,CUST-1052,ORD-8827,delayed_delivery,medium,resolved,2026-05-12T14:45:00Z,2026-05-14T16:45:00Z,Delivery ETA updated
+TKT-2035,CUST-1031,ORD-8920,coupon_failure,low,resolved,2026-06-08T13:00:00Z,2026-06-10T04:00:00Z,Loyalty points adjusted
+TKT-2036,CUST-1082,ORD-9003,delayed_delivery,high,resolved,2026-06-15T10:45:00Z,2026-06-16T07:45:00Z,Delivery ETA updated
+TKT-2037,CUST-1070,ORD-9005,account_takeover,high,resolved,2026-05-25T14:45:00Z,2026-05-27T14:45:00Z,Sent for human security approval
+TKT-2038,CUST-1007,ORD-8992,coupon_failure,medium,escalated,2026-05-30T14:45:00Z,,Awaiting compliance review
+TKT-2039,CUST-1070,ORD-8970,coupon_failure,high,resolved,2026-05-03T18:00:00Z,2026-05-04T16:00:00Z,Coupon reissued
+TKT-2040,CUST-1085,ORD-8974,damaged_item,low,resolved,2026-04-08T19:15:00Z,2026-04-10T16:15:00Z,Return pickup arranged
+TKT-2041,CUST-1014,ORD-9049,privacy_complaint,high,resolved,2026-04-27T12:15:00Z,2026-04-30T03:15:00Z,Data access request logged
+TKT-2042,CUST-1030,ORD-8863,damaged_item,medium,resolved,2026-05-04T15:00:00Z,2026-05-06T22:00:00Z,Return pickup arranged
+TKT-2043,CUST-1035,ORD-9057,coupon_failure,medium,resolved,2026-05-16T18:30:00Z,2026-05-17T13:30:00Z,Loyalty points adjusted
+TKT-2044,CUST-1072,ORD-8840,damaged_item,low,escalated,2026-05-26T19:15:00Z,,Awaiting compliance review
+TKT-2045,CUST-1095,ORD-8877,wrong_item,low,resolved,2026-04-14T08:30:00Z,2026-04-15T05:30:00Z,Correct item replacement created
+TKT-2046,CUST-1055,ORD-9114,privacy_complaint,high,open,2026-04-08T18:45:00Z,,
+TKT-2047,CUST-1019,ORD-9089,account_takeover,high,resolved,2026-06-16T18:00:00Z,2026-06-19T16:00:00Z,Sent for human security approval
+TKT-2048,CUST-1050,ORD-8948,missing_delivery,high,escalated,2026-05-08T19:30:00Z,,Sent for supervisor approval
+TKT-2049,CUST-1045,ORD-8878,duplicate_payment,high,resolved,2026-05-06T19:00:00Z,2026-05-08T23:00:00Z,Duplicate charge refund initiated
+TKT-2050,CUST-1025,ORD-8966,high_value_refund,high,resolved,2026-05-11T18:15:00Z,2026-05-12T06:15:00Z,Supervisor approved high value refund
+TKT-2051,CUST-1080,ORD-8922,damaged_item,high,resolved,2026-05-10T20:00:00Z,2026-05-12T18:00:00Z,Refund approved for damaged item
+TKT-2052,CUST-1096,ORD-8821,account_takeover,high,resolved,2026-05-20T11:30:00Z,2026-05-22T07:30:00Z,Sent for human security approval
+TKT-2053,CUST-1042,ORD-8847,damaged_item,medium,resolved,2026-06-18T20:45:00Z,2026-06-20T10:45:00Z,Replacement approved after photo review
+TKT-2054,CUST-1072,ORD-8840,missing_delivery,high,escalated,2026-05-28T12:00:00Z,,Awaiting compliance review
+TKT-2055,CUST-1043,ORD-9099,coupon_failure,low,resolved,2026-04-13T19:00:00Z,2026-04-16T19:00:00Z,Loyalty points adjusted
+TKT-2056,CUST-1082,ORD-9006,duplicate_payment,low,resolved,2026-04-17T13:15:00Z,2026-04-18T19:15:00Z,Duplicate charge refund initiated
+TKT-2057,CUST-1003,ORD-8901,coupon_failure,low,resolved,2026-04-20T11:00:00Z,2026-04-21T05:00:00Z,Loyalty points adjusted
+TKT-2058,CUST-1009,ORD-8916,wrong_item,medium,resolved,2026-04-16T18:30:00Z,2026-04-19T09:30:00Z,Return label issued
+TKT-2059,CUST-1032,ORD-9042,missing_delivery,high,resolved,2026-05-20T13:30:00Z,2026-05-23T04:30:00Z,Replacement approved after lost confirmation
+TKT-2060,CUST-1047,ORD-8890,duplicate_payment,medium,resolved,2026-05-09T20:00:00Z,2026-05-10T07:00:00Z,Payment gateway review completed
+TKT-2061,CUST-1100,ORD-9075,privacy_complaint,high,open,2026-05-29T15:15:00Z,,
+TKT-2062,CUST-1092,ORD-8855,wrong_item,high,open,2026-06-16T09:00:00Z,,
+TKT-2063,CUST-1057,ORD-9050,coupon_failure,high,resolved,2026-05-26T14:00:00Z,2026-05-27T06:00:00Z,Loyalty points adjusted
+TKT-2064,CUST-1045,ORD-8878,delayed_delivery,high,resolved,2026-05-02T09:45:00Z,2026-05-03T18:45:00Z,Delivery ETA updated
+TKT-2065,CUST-1045,ORD-9054,coupon_failure,medium,resolved,2026-04-14T18:00:00Z,2026-04-15T01:00:00Z,Coupon reissued
+TKT-2066,CUST-1050,ORD-9085,missing_delivery,high,resolved,2026-05-15T16:45:00Z,2026-05-17T01:45:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2067,CUST-1082,ORD-8994,duplicate_payment,high,resolved,2026-05-31T14:15:00Z,2026-06-02T15:15:00Z,Duplicate charge refund initiated
+TKT-2068,CUST-1085,ORD-9096,coupon_failure,low,resolved,2026-05-28T13:00:00Z,2026-05-28T21:00:00Z,Loyalty points adjusted
+TKT-2069,CUST-1030,ORD-8863,wrong_item,medium,resolved,2026-05-08T11:15:00Z,2026-05-08T22:15:00Z,Return label issued
+TKT-2070,CUST-1008,ORD-8898,delayed_delivery,low,resolved,2026-04-30T09:30:00Z,2026-05-02T02:30:00Z,Carrier delay explained
+TKT-2071,CUST-1045,ORD-8878,delayed_delivery,high,resolved,2026-04-27T09:30:00Z,2026-04-30T04:30:00Z,Shipping fee coupon issued
+TKT-2072,CUST-1054,ORD-9028,privacy_complaint,high,escalated,2026-05-09T17:45:00Z,,Escalated to specialist queue
+TKT-2073,CUST-1026,ORD-8975,duplicate_payment,low,resolved,2026-05-14T12:00:00Z,2026-05-15T13:00:00Z,Payment gateway review completed
+TKT-2074,CUST-1008,ORD-8842,high_value_refund,high,resolved,2026-06-05T14:00:00Z,2026-06-06T02:00:00Z,Sent for supervisor approval
+TKT-2075,CUST-1085,ORD-9111,duplicate_payment,low,resolved,2026-05-16T18:00:00Z,2026-05-19T13:00:00Z,Payment gateway review completed
+TKT-2076,CUST-1096,ORD-8932,delayed_delivery,medium,resolved,2026-05-10T20:30:00Z,2026-05-13T12:30:00Z,Delivery ETA updated
+TKT-2077,CUST-1070,ORD-9005,privacy_complaint,high,resolved,2026-05-31T09:15:00Z,2026-06-03T06:15:00Z,Privacy request forwarded to DPO
+TKT-2078,CUST-1058,ORD-9086,refund_delay,low,resolved,2026-05-02T18:00:00Z,2026-05-05T01:00:00Z,Bank reference number shared
+TKT-2079,CUST-1023,ORD-8972,coupon_failure,low,resolved,2026-05-18T16:15:00Z,2026-05-20T12:15:00Z,Coupon reissued
+TKT-2080,CUST-1040,ORD-8838,damaged_item,high,open,2026-04-26T15:00:00Z,,
+TKT-2081,CUST-1063,ORD-8915,privacy_complaint,high,open,2026-05-04T16:15:00Z,,
+TKT-2082,CUST-1019,ORD-8968,damaged_item,high,resolved,2026-04-17T09:00:00Z,2026-04-19T09:00:00Z,Return pickup arranged
+TKT-2083,CUST-1062,ORD-9032,delayed_delivery,low,resolved,2026-04-22T10:15:00Z,2026-04-24T01:15:00Z,Carrier delay explained
+TKT-2084,CUST-1053,ORD-8993,delayed_delivery,medium,escalated,2026-06-03T16:00:00Z,,Escalated to specialist queue
+TKT-2085,CUST-1038,ORD-8911,coupon_failure,low,resolved,2026-05-17T19:15:00Z,2026-05-19T13:15:00Z,Coupon reissued
+TKT-2086,CUST-1088,ORD-9030,privacy_complaint,high,resolved,2026-06-20T13:15:00Z,2026-06-23T06:15:00Z,Data access request logged
+TKT-2087,CUST-1054,ORD-9088,damaged_item,high,open,2026-05-18T14:00:00Z,,
+TKT-2088,CUST-1031,ORD-8904,high_value_refund,high,open,2026-06-17T20:00:00Z,,
+TKT-2089,CUST-1019,ORD-9089,coupon_failure,medium,open,2026-06-24T14:00:00Z,,
+TKT-2090,CUST-1060,ORD-8924,privacy_complaint,high,escalated,2026-04-03T20:45:00Z,,Sent for supervisor approval
+TKT-2091,CUST-1004,ORD-9103,refund_delay,high,resolved,2026-05-20T12:45:00Z,2026-05-22T10:45:00Z,Refund status confirmed
+TKT-2092,CUST-1044,ORD-8989,wrong_item,medium,escalated,2026-05-15T12:15:00Z,,Sent for supervisor approval
+TKT-2093,CUST-1038,ORD-8876,wrong_item,low,escalated,2026-06-26T11:45:00Z,,Escalated to specialist queue
+TKT-2094,CUST-1080,ORD-8919,missing_delivery,high,resolved,2026-06-10T17:00:00Z,2026-06-12T16:00:00Z,Carrier investigation started
+TKT-2095,CUST-1041,ORD-8967,high_value_refund,high,open,2026-04-29T11:00:00Z,,
+TKT-2096,CUST-1082,ORD-8853,delayed_delivery,low,open,2026-06-04T12:30:00Z,,
+TKT-2097,CUST-1055,ORD-8903,duplicate_payment,medium,resolved,2026-06-15T11:00:00Z,2026-06-16T08:00:00Z,Payment gateway review completed
+TKT-2098,CUST-1053,ORD-9112,wrong_item,low,resolved,2026-06-02T12:30:00Z,2026-06-03T06:30:00Z,Return label issued
+TKT-2099,CUST-1010,ORD-9023,refund_delay,high,resolved,2026-05-02T18:00:00Z,2026-05-05T06:00:00Z,Refund status confirmed
+TKT-2100,CUST-1044,ORD-8836,delayed_delivery,medium,resolved,2026-05-01T12:45:00Z,2026-05-04T02:45:00Z,Shipping fee coupon issued
+TKT-2101,CUST-1005,ORD-9074,refund_delay,high,resolved,2026-06-21T17:15:00Z,2026-06-23T01:15:00Z,Bank reference number shared
+TKT-2102,CUST-1090,ORD-8923,account_takeover,high,resolved,2026-05-07T12:30:00Z,2026-05-09T19:30:00Z,Sent for human security approval
+TKT-2103,CUST-1003,ORD-8901,delayed_delivery,medium,resolved,2026-04-27T11:15:00Z,2026-04-28T22:15:00Z,Delivery ETA updated
+TKT-2104,CUST-1072,ORD-8840,wrong_item,high,escalated,2026-05-28T08:30:00Z,,Escalated to specialist queue
+TKT-2105,CUST-1088,ORD-9073,delayed_delivery,low,escalated,2026-05-11T20:00:00Z,,Sent for supervisor approval
+TKT-2106,CUST-1004,ORD-8951,high_value_refund,high,resolved,2026-06-03T19:00:00Z,2026-06-05T23:00:00Z,Sent for supervisor approval
+TKT-2107,CUST-1045,ORD-8865,duplicate_payment,medium,escalated,2026-05-23T14:15:00Z,,Sent for supervisor approval
+TKT-2108,CUST-1091,ORD-9094,wrong_item,medium,resolved,2026-04-20T10:30:00Z,2026-04-23T03:30:00Z,Return label issued
+TKT-2109,CUST-1084,ORD-9102,damaged_item,medium,resolved,2026-06-17T12:00:00Z,2026-06-19T17:00:00Z,Replacement approved after photo review
+TKT-2110,CUST-1042,ORD-9047,wrong_item,medium,resolved,2026-04-18T14:00:00Z,2026-04-20T18:00:00Z,Correct item replacement created
+TKT-2111,CUST-1029,ORD-9105,account_takeover,high,resolved,2026-05-07T09:15:00Z,2026-05-09T10:15:00Z,Sent for human security approval
+TKT-2112,CUST-1067,ORD-8912,high_value_refund,high,escalated,2026-05-10T16:30:00Z,,Escalated to specialist queue
+TKT-2113,CUST-1051,ORD-8857,account_takeover,high,resolved,2026-06-06T13:45:00Z,2026-06-08T20:45:00Z,Account recovery and security review initiated
+TKT-2114,CUST-1017,ORD-8960,delayed_delivery,medium,escalated,2026-06-01T19:15:00Z,,Sent for supervisor approval
+TKT-2115,CUST-1023,ORD-8972,coupon_failure,low,resolved,2026-05-19T15:45:00Z,2026-05-22T13:45:00Z,Loyalty points adjusted
+TKT-2116,CUST-1015,ORD-9109,delayed_delivery,medium,resolved,2026-06-14T15:00:00Z,2026-06-16T01:00:00Z,Delivery ETA updated
+TKT-2117,CUST-1091,ORD-9072,duplicate_payment,low,resolved,2026-06-05T12:30:00Z,2026-06-06T16:30:00Z,Duplicate charge refund initiated
+TKT-2118,CUST-1063,ORD-9048,duplicate_payment,low,resolved,2026-04-14T11:30:00Z,2026-04-16T21:30:00Z,Duplicate charge refund initiated
+TKT-2119,CUST-1024,ORD-8965,refund_delay,medium,resolved,2026-05-30T20:45:00Z,2026-06-01T07:45:00Z,Refund status confirmed
+TKT-2120,CUST-1012,ORD-9058,privacy_complaint,high,resolved,2026-06-05T11:30:00Z,2026-06-05T21:30:00Z,Data access request logged
+TKT-2121,CUST-1100,ORD-8980,wrong_item,low,resolved,2026-05-18T08:30:00Z,2026-05-20T14:30:00Z,Return label issued
+TKT-2122,CUST-1007,ORD-8992,coupon_failure,low,escalated,2026-05-25T09:15:00Z,,Escalated to specialist queue
+TKT-2123,CUST-1072,ORD-8840,missing_delivery,high,open,2026-05-24T14:45:00Z,,
+TKT-2124,CUST-1063,ORD-9087,duplicate_payment,low,resolved,2026-04-22T19:00:00Z,2026-04-23T09:00:00Z,Duplicate charge refund initiated
+TKT-2125,CUST-1084,ORD-9055,coupon_failure,high,resolved,2026-05-08T09:45:00Z,2026-05-10T06:45:00Z,Loyalty points adjusted
+TKT-2126,CUST-1063,ORD-8861,wrong_item,medium,resolved,2026-04-30T15:30:00Z,2026-05-01T12:30:00Z,Return label issued
+TKT-2127,CUST-1082,ORD-8853,account_takeover,high,resolved,2026-05-31T16:00:00Z,2026-06-01T12:00:00Z,Account recovery and security review initiated
+TKT-2128,CUST-1047,ORD-8947,missing_delivery,high,resolved,2026-05-08T20:30:00Z,2026-05-11T01:30:00Z,Carrier investigation started
+TKT-2129,CUST-1050,ORD-8851,account_takeover,high,resolved,2026-05-14T09:30:00Z,2026-05-16T05:30:00Z,Sent for human security approval
+TKT-2130,CUST-1068,ORD-9016,damaged_item,high,escalated,2026-06-02T19:15:00Z,,Sent for supervisor approval
+TKT-2131,CUST-1074,ORD-8943,coupon_failure,medium,resolved,2026-05-09T08:15:00Z,2026-05-12T05:15:00Z,Coupon reissued
+TKT-2132,CUST-1015,ORD-9067,privacy_complaint,high,escalated,2026-04-30T16:15:00Z,,Escalated to specialist queue
+TKT-2133,CUST-1022,ORD-8958,wrong_item,high,open,2026-06-25T08:00:00Z,,
+TKT-2134,CUST-1042,ORD-9010,delayed_delivery,medium,resolved,2026-06-12T12:00:00Z,2026-06-13T08:00:00Z,Delivery ETA updated
+TKT-2135,CUST-1077,ORD-9113,privacy_complaint,high,open,2026-06-07T14:30:00Z,,
+TKT-2136,CUST-1062,ORD-9032,delayed_delivery,high,resolved,2026-04-23T20:15:00Z,2026-04-25T11:15:00Z,Delivery ETA updated
+TKT-2137,CUST-1023,ORD-9081,wrong_item,low,open,2026-06-05T10:30:00Z,,
+TKT-2138,CUST-1083,ORD-9052,missing_delivery,high,resolved,2026-06-19T18:00:00Z,2026-06-21T07:00:00Z,Carrier investigation started
+TKT-2139,CUST-1085,ORD-9108,refund_delay,low,resolved,2026-04-10T13:00:00Z,2026-04-12T05:00:00Z,Refund status confirmed
+TKT-2140,CUST-1031,ORD-8964,missing_delivery,high,resolved,2026-04-10T16:15:00Z,2026-04-13T13:15:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2141,CUST-1008,ORD-8898,account_takeover,high,escalated,2026-05-02T18:45:00Z,,Escalated to specialist queue
+TKT-2142,CUST-1045,ORD-8865,coupon_failure,low,open,2026-05-23T09:45:00Z,,
+TKT-2143,CUST-1026,ORD-9038,high_value_refund,high,resolved,2026-05-11T17:45:00Z,2026-05-12T06:45:00Z,Sent for supervisor approval
+TKT-2144,CUST-1054,ORD-8997,delayed_delivery,low,resolved,2026-05-27T12:30:00Z,2026-05-29T17:30:00Z,Carrier delay explained
+TKT-2145,CUST-1078,ORD-9051,coupon_failure,medium,resolved,2026-06-04T16:30:00Z,2026-06-06T14:30:00Z,Coupon reissued
+TKT-2146,CUST-1063,ORD-9048,privacy_complaint,high,resolved,2026-04-16T10:15:00Z,2026-04-18T04:15:00Z,Data access request logged
+TKT-2147,CUST-1060,ORD-9008,coupon_failure,medium,resolved,2026-05-01T11:00:00Z,2026-05-03T09:00:00Z,Loyalty points adjusted
+TKT-2148,CUST-1070,ORD-9071,missing_delivery,high,resolved,2026-04-23T19:30:00Z,2026-04-24T01:30:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2149,CUST-1026,ORD-8979,duplicate_payment,medium,resolved,2026-05-25T08:00:00Z,2026-05-27T22:00:00Z,Duplicate charge refund initiated
+TKT-2150,CUST-1045,ORD-8823,delayed_delivery,medium,resolved,2026-04-12T09:00:00Z,2026-04-13T07:00:00Z,Carrier delay explained
+TKT-2151,CUST-1073,ORD-8963,damaged_item,medium,escalated,2026-05-20T14:30:00Z,,Sent for supervisor approval
+TKT-2152,CUST-1082,ORD-9006,privacy_complaint,high,resolved,2026-04-11T11:00:00Z,2026-04-13T15:00:00Z,Privacy request forwarded to DPO
+TKT-2153,CUST-1020,ORD-8874,damaged_item,high,resolved,2026-04-22T19:30:00Z,2026-04-24T13:30:00Z,Replacement approved after photo review
+TKT-2154,CUST-1097,ORD-8856,privacy_complaint,high,resolved,2026-05-18T08:45:00Z,2026-05-19T13:45:00Z,Data access request logged
+TKT-2155,CUST-1013,ORD-9044,damaged_item,low,resolved,2026-05-03T15:15:00Z,2026-05-04T08:15:00Z,Refund approved for damaged item
+TKT-2156,CUST-1006,ORD-9031,account_takeover,high,resolved,2026-05-01T19:15:00Z,2026-05-04T02:15:00Z,Sent for human security approval
+TKT-2157,CUST-1040,ORD-8950,high_value_refund,high,escalated,2026-04-08T08:30:00Z,,Escalated to specialist queue
+TKT-2158,CUST-1066,ORD-9027,privacy_complaint,high,resolved,2026-06-12T11:45:00Z,2026-06-13T23:45:00Z,Privacy request forwarded to DPO
+TKT-2159,CUST-1008,ORD-8991,wrong_item,high,resolved,2026-04-16T16:45:00Z,2026-04-17T11:45:00Z,Return label issued
+TKT-2160,CUST-1058,ORD-9107,delayed_delivery,high,escalated,2026-04-29T17:15:00Z,,Escalated to specialist queue
+TKT-2161,CUST-1066,ORD-9004,missing_delivery,high,escalated,2026-04-30T08:30:00Z,,Escalated to specialist queue
+TKT-2162,CUST-1034,ORD-8956,account_takeover,high,resolved,2026-04-10T12:45:00Z,2026-04-13T03:45:00Z,Sent for human security approval
+TKT-2163,CUST-1046,ORD-8954,wrong_item,high,open,2026-06-13T09:15:00Z,,
+TKT-2164,CUST-1091,ORD-9039,duplicate_payment,high,resolved,2026-05-21T16:45:00Z,2026-05-23T11:45:00Z,Duplicate charge refund initiated
+TKT-2165,CUST-1062,ORD-9032,coupon_failure,medium,resolved,2026-04-24T19:45:00Z,2026-04-26T06:45:00Z,Loyalty points adjusted
+TKT-2166,CUST-1031,ORD-8904,high_value_refund,high,resolved,2026-06-18T12:30:00Z,2026-06-20T15:30:00Z,Supervisor approved high value refund
+TKT-2167,CUST-1066,ORD-9004,duplicate_payment,medium,resolved,2026-04-29T12:45:00Z,2026-04-30T04:45:00Z,Duplicate charge refund initiated
+TKT-2168,CUST-1042,ORD-8982,wrong_item,high,resolved,2026-06-15T09:45:00Z,2026-06-16T02:45:00Z,Correct item replacement created
+TKT-2169,CUST-1010,ORD-8896,wrong_item,medium,resolved,2026-05-04T16:30:00Z,2026-05-07T09:30:00Z,Return label issued
+TKT-2170,CUST-1096,ORD-8932,duplicate_payment,medium,open,2026-05-08T19:15:00Z,,
+TKT-2171,CUST-1008,ORD-8850,coupon_failure,low,escalated,2026-04-24T20:45:00Z,,Awaiting compliance review
+TKT-2172,CUST-1029,ORD-9011,refund_delay,low,resolved,2026-05-24T10:00:00Z,2026-05-26T08:00:00Z,Refund status confirmed
+TKT-2173,CUST-1021,ORD-8866,damaged_item,medium,resolved,2026-06-10T11:30:00Z,2026-06-11T15:30:00Z,Replacement approved after photo review
+TKT-2174,CUST-1096,ORD-9029,coupon_failure,medium,escalated,2026-06-06T08:30:00Z,,Sent for supervisor approval
+TKT-2175,CUST-1031,ORD-8920,delayed_delivery,low,resolved,2026-06-10T08:30:00Z,2026-06-12T06:30:00Z,Delivery ETA updated
+TKT-2176,CUST-1044,ORD-8839,account_takeover,high,open,2026-06-01T13:00:00Z,,
+TKT-2177,CUST-1037,ORD-8957,coupon_failure,medium,resolved,2026-05-01T15:45:00Z,2026-05-03T23:45:00Z,Loyalty points adjusted
+TKT-2178,CUST-1010,ORD-8995,duplicate_payment,high,escalated,2026-06-03T18:15:00Z,,Awaiting compliance review
+TKT-2179,CUST-1013,ORD-9044,wrong_item,low,resolved,2026-05-04T12:15:00Z,2026-05-04T16:15:00Z,Return label issued
+TKT-2180,CUST-1086,ORD-8959,duplicate_payment,high,resolved,2026-05-23T17:00:00Z,2026-05-25T22:00:00Z,Duplicate charge refund initiated
+TKT-2181,CUST-1057,ORD-9041,wrong_item,high,resolved,2026-05-02T19:15:00Z,2026-05-04T10:15:00Z,Correct item replacement created
+TKT-2182,CUST-1009,ORD-8859,privacy_complaint,high,resolved,2026-05-20T11:15:00Z,2026-05-20T16:15:00Z,Privacy request forwarded to DPO
+TKT-2183,CUST-1082,ORD-9003,coupon_failure,medium,resolved,2026-06-15T18:00:00Z,2026-06-16T14:00:00Z,Loyalty points adjusted
+TKT-2184,CUST-1035,ORD-9065,coupon_failure,medium,resolved,2026-05-03T09:00:00Z,2026-05-04T23:00:00Z,Coupon reissued
+TKT-2185,CUST-1051,ORD-8857,coupon_failure,low,open,2026-06-07T18:00:00Z,,
+TKT-2186,CUST-1069,ORD-8905,refund_delay,medium,resolved,2026-05-25T16:15:00Z,2026-05-26T18:15:00Z,Bank reference number shared
+TKT-2187,CUST-1040,ORD-8887,wrong_item,medium,resolved,2026-06-23T11:30:00Z,2026-06-23T19:30:00Z,Return label issued
+TKT-2188,CUST-1007,ORD-8883,missing_delivery,high,resolved,2026-04-03T17:00:00Z,2026-04-05T09:00:00Z,Customer asked to wait 24 hours after delivered scan
+TKT-2189,CUST-1068,ORD-9091,wrong_item,low,resolved,2026-04-17T16:30:00Z,2026-04-20T02:30:00Z,Correct item replacement created
+TKT-2190,CUST-1097,ORD-9056,damaged_item,high,open,2026-04-09T15:30:00Z,,
+TKT-2191,CUST-1085,ORD-9096,coupon_failure,medium,open,2026-05-31T09:15:00Z,,
+TKT-2192,CUST-1049,ORD-9033,duplicate_payment,high,resolved,2026-04-27T08:45:00Z,2026-04-30T04:45:00Z,Duplicate charge refund initiated
+TKT-2193,CUST-1007,ORD-9000,missing_delivery,high,resolved,2026-05-27T11:00:00Z,2026-05-28T17:00:00Z,Replacement approved after lost confirmation
+TKT-2194,CUST-1063,ORD-8915,account_takeover,high,resolved,2026-05-08T08:00:00Z,2026-05-09T06:00:00Z,Account recovery and security review initiated
+TKT-2195,CUST-1026,ORD-8975,damaged_item,high,resolved,2026-05-19T15:30:00Z,2026-05-20T13:30:00Z,Refund approved for damaged item
+TKT-2196,CUST-1001,ORD-9080,privacy_complaint,high,resolved,2026-05-23T09:30:00Z,2026-05-26T02:30:00Z,Data access request logged
+TKT-2197,CUST-1037,ORD-8826,wrong_item,medium,resolved,2026-05-13T13:30:00Z,2026-05-15T03:30:00Z,Return label issued
+TKT-2198,CUST-1091,ORD-9092,privacy_complaint,high,resolved,2026-04-25T13:45:00Z,2026-04-27T23:45:00Z,Privacy request forwarded to DPO
+TKT-2199,CUST-1045,ORD-8823,account_takeover,high,open,2026-04-09T10:00:00Z,,
+TKT-2200,CUST-1008,ORD-9037,refund_delay,high,resolved,2026-05-18T09:00:00Z,2026-05-18T19:00:00Z,Refund status confirmed

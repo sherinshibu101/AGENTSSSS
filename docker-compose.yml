@@ -1,0 +1,17 @@
+services:
+  redis:
+    image: redis/redis-stack-server:7.4.0-v8
+    container_name: supportflow-redis
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - supportflow_redis_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  supportflow_redis_data:

@@ -1,0 +1,11 @@
+policy_id,filename,title,version,effective_date,category,risk_level,active
+refund-policy-v2,refund-policy.pdf,Refund Policy,2.0,2026-01-01,refund,medium,true
+returns-policy-v2,returns-policy.pdf,Returns Policy,2.0,2026-02-01,returns,medium,true
+delivery-policy-v3,delivery-policy.pdf,Delivery Policy,3.0,2026-03-15,delivery,medium,true
+damaged-item-v1,damaged-item.pdf,Damaged Item Procedure,1.0,2026-02-20,returns,medium,true
+payment-dispute-v1,payment-dispute.pdf,Payment Dispute Policy,1.0,2026-01-15,payment,high,true
+account-security-v1,account-security.pdf,Account Security Procedure,1.0,2026-04-01,security,high,true
+privacy-policy-v1,privacy-policy.pdf,Privacy Policy,1.0,2026-04-10,privacy,high,true
+escalation-policy-v1,escalation-policy.pdf,Escalation Policy,1.0,2026-01-20,support,medium,true
+loyalty-policy-v1,loyalty-policy.pdf,Loyalty Member Policy,1.0,2026-03-01,loyalty,low,true
+support-sla-v1,support-sla.pdf,Support SLA,1.0,2026-01-05,support,medium,true

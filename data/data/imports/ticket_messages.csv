@@ -1,0 +1,801 @@
+message_id,ticket_id,sender,sent_at,message
+MSG-001,TKT-2001,customer,2026-06-07T18:20:00Z,I received the wrong item.
+MSG-002,TKT-2001,agent,2026-06-07T18:33:00Z,Sorry about that. Please share a photo of the product label.
+MSG-003,TKT-2001,customer,2026-06-07T18:40:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-004,TKT-2002,customer,2026-04-09T19:32:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-005,TKT-2002,agent,2026-04-09T19:47:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-006,TKT-2002,customer,2026-04-09T20:02:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-007,TKT-2002,agent,2026-04-09T20:10:00Z,Resolved: Customer asked to wait 24 hours after delivered scan.
+MSG-008,TKT-2003,customer,2026-06-10T14:30:00Z,I want my personal data deleted.
+MSG-009,TKT-2003,agent,2026-06-10T14:47:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-010,TKT-2003,customer,2026-06-10T15:02:00Z,I will forward this to the DPO queue for review.
+MSG-011,TKT-2003,agent,2026-06-10T15:08:00Z,Resolved: Privacy request forwarded to DPO.
+MSG-012,TKT-2004,customer,2026-04-28T12:01:00Z,My refund has not arrived yet.
+MSG-013,TKT-2004,agent,2026-04-28T12:14:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-014,TKT-2004,customer,2026-04-28T12:32:00Z,I will check the refund reference number and status.
+MSG-015,TKT-2004,agent,2026-04-28T12:37:00Z,Please send the reference number.
+MSG-016,TKT-2004,customer,2026-04-28T12:54:00Z,My refund has not arrived yet.
+MSG-017,TKT-2004,agent,2026-04-28T13:07:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-018,TKT-2005,customer,2026-06-11T17:21:00Z,My order has not arrived by the promised date.
+MSG-019,TKT-2005,agent,2026-06-11T17:28:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-020,TKT-2005,customer,2026-06-11T17:47:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-021,TKT-2005,agent,2026-06-11T17:53:00Z,Please update me as soon as possible.
+MSG-022,TKT-2005,customer,2026-06-11T18:09:00Z,Resolved: Carrier delay explained.
+MSG-023,TKT-2006,customer,2026-05-11T13:07:00Z,I received the wrong item.
+MSG-024,TKT-2006,agent,2026-05-11T13:13:00Z,Sorry about that. Please share a photo of the product label.
+MSG-025,TKT-2006,customer,2026-05-11T13:26:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-026,TKT-2006,agent,2026-05-11T13:36:00Z,"Thanks, please proceed."
+MSG-027,TKT-2006,customer,2026-05-11T13:48:00Z,I received the wrong item.
+MSG-028,TKT-2006,agent,2026-05-11T14:06:00Z,Resolved: Return label issued.
+MSG-029,TKT-2007,customer,2026-05-13T17:02:00Z,The item arrived damaged and I have photos.
+MSG-030,TKT-2007,agent,2026-05-13T17:18:00Z,Please upload photos of the package and item for verification.
+MSG-031,TKT-2007,customer,2026-05-13T17:24:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-032,TKT-2007,agent,2026-05-13T17:38:00Z,Resolved: Refund approved for damaged item.
+MSG-033,TKT-2008,customer,2026-04-06T18:53:00Z,My order has not arrived by the promised date.
+MSG-034,TKT-2008,agent,2026-04-06T19:03:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-035,TKT-2008,customer,2026-04-06T19:13:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-036,TKT-2008,agent,2026-04-06T19:24:00Z,Please update me as soon as possible.
+MSG-037,TKT-2009,customer,2026-04-05T18:35:00Z,I received the wrong item.
+MSG-038,TKT-2009,agent,2026-04-05T18:43:00Z,Sorry about that. Please share a photo of the product label.
+MSG-039,TKT-2009,customer,2026-04-05T18:57:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-040,TKT-2009,agent,2026-04-05T19:08:00Z,"Thanks, please proceed."
+MSG-041,TKT-2009,customer,2026-04-05T19:19:00Z,Resolved: Correct item replacement created.
+MSG-042,TKT-2010,customer,2026-06-01T15:35:00Z,The item arrived damaged and I have photos.
+MSG-043,TKT-2010,agent,2026-06-01T15:45:00Z,Please upload photos of the package and item for verification.
+MSG-044,TKT-2010,customer,2026-06-01T15:57:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-045,TKT-2010,agent,2026-06-01T16:08:00Z,I prefer a replacement.
+MSG-046,TKT-2010,customer,2026-06-01T16:23:00Z,The item arrived damaged and I have photos.
+MSG-047,TKT-2010,agent,2026-06-01T16:31:00Z,Resolved: Return pickup arranged.
+MSG-048,TKT-2011,customer,2026-04-28T19:53:00Z,My refund has not arrived yet.
+MSG-049,TKT-2011,agent,2026-04-28T19:59:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-050,TKT-2011,customer,2026-04-28T20:09:00Z,I will check the refund reference number and status.
+MSG-051,TKT-2011,agent,2026-04-28T20:28:00Z,Please send the reference number.
+MSG-052,TKT-2011,customer,2026-04-28T20:37:00Z,My refund has not arrived yet.
+MSG-053,TKT-2011,agent,2026-04-28T20:53:00Z,Resolved: Bank reference number shared.
+MSG-054,TKT-2012,customer,2026-04-06T18:16:00Z,I received the wrong item.
+MSG-055,TKT-2012,agent,2026-04-06T18:29:00Z,Sorry about that. Please share a photo of the product label.
+MSG-056,TKT-2012,customer,2026-04-06T18:40:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-057,TKT-2012,agent,2026-04-06T18:53:00Z,"Thanks, please proceed."
+MSG-058,TKT-2012,customer,2026-04-06T19:04:00Z,I received the wrong item.
+MSG-059,TKT-2013,customer,2026-05-23T11:47:00Z,Someone changed my account email and placed an order.
+MSG-060,TKT-2013,agent,2026-05-23T12:01:00Z,"For safety, reset your password and do not share OTPs."
+MSG-061,TKT-2013,customer,2026-05-23T12:11:00Z,We are starting account recovery and a security review.
+MSG-062,TKT-2013,agent,2026-05-23T12:28:00Z,Please lock the account until review is complete.
+MSG-063,TKT-2013,customer,2026-05-23T12:37:00Z,Resolved: Sent for human security approval.
+MSG-064,TKT-2014,customer,2026-05-09T18:20:00Z,I want my personal data deleted.
+MSG-065,TKT-2014,agent,2026-05-09T18:29:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-066,TKT-2014,customer,2026-05-09T18:43:00Z,I will forward this to the DPO queue for review.
+MSG-067,TKT-2014,agent,2026-05-09T18:56:00Z,Resolved: Privacy request forwarded to DPO.
+MSG-068,TKT-2015,customer,2026-05-16T12:20:00Z,I received the wrong item.
+MSG-069,TKT-2015,agent,2026-05-16T12:32:00Z,Sorry about that. Please share a photo of the product label.
+MSG-070,TKT-2015,customer,2026-05-16T12:39:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-071,TKT-2015,agent,2026-05-16T12:55:00Z,"Thanks, please proceed."
+MSG-072,TKT-2015,customer,2026-05-16T13:05:00Z,I received the wrong item.
+MSG-073,TKT-2015,agent,2026-05-16T13:19:00Z,Resolved: Correct item replacement created.
+MSG-074,TKT-2016,customer,2026-06-06T15:34:00Z,I received the wrong item.
+MSG-075,TKT-2016,agent,2026-06-06T15:49:00Z,Sorry about that. Please share a photo of the product label.
+MSG-076,TKT-2016,customer,2026-06-06T15:55:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-077,TKT-2016,agent,2026-06-06T16:06:00Z,"Thanks, please proceed."
+MSG-078,TKT-2017,customer,2026-05-18T17:36:00Z,My refund has not arrived yet.
+MSG-079,TKT-2017,agent,2026-05-18T17:49:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-080,TKT-2017,customer,2026-05-18T17:59:00Z,I will check the refund reference number and status.
+MSG-081,TKT-2018,customer,2026-06-07T20:53:00Z,I was charged twice for the same order.
+MSG-082,TKT-2018,agent,2026-06-07T21:02:00Z,Please share both transaction references without sharing OTP or password.
+MSG-083,TKT-2018,customer,2026-06-07T21:11:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-084,TKT-2018,agent,2026-06-07T21:27:00Z,I have shared the IDs.
+MSG-085,TKT-2019,customer,2026-04-03T11:22:00Z,The item arrived damaged and I have photos.
+MSG-086,TKT-2019,agent,2026-04-03T11:35:00Z,Please upload photos of the package and item for verification.
+MSG-087,TKT-2019,customer,2026-04-03T11:45:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-088,TKT-2019,agent,2026-04-03T11:53:00Z,Resolved: Refund approved for damaged item.
+MSG-089,TKT-2020,customer,2026-04-18T15:37:00Z,I want my personal data deleted.
+MSG-090,TKT-2020,agent,2026-04-18T15:48:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-091,TKT-2020,customer,2026-04-18T15:54:00Z,I will forward this to the DPO queue for review.
+MSG-092,TKT-2020,agent,2026-04-18T16:06:00Z,Please confirm the timeline.
+MSG-093,TKT-2020,customer,2026-04-18T16:23:00Z,I want my personal data deleted.
+MSG-094,TKT-2021,customer,2026-06-07T08:50:00Z,Someone changed my account email and placed an order.
+MSG-095,TKT-2021,agent,2026-06-07T09:01:00Z,"For safety, reset your password and do not share OTPs."
+MSG-096,TKT-2021,customer,2026-06-07T09:11:00Z,We are starting account recovery and a security review.
+MSG-097,TKT-2021,agent,2026-06-07T09:29:00Z,Please lock the account until review is complete.
+MSG-098,TKT-2021,customer,2026-06-07T09:33:00Z,Someone changed my account email and placed an order.
+MSG-099,TKT-2021,agent,2026-06-07T09:51:00Z,"For safety, reset your password and do not share OTPs."
+MSG-100,TKT-2022,customer,2026-06-01T14:49:00Z,I received the wrong item.
+MSG-101,TKT-2022,agent,2026-06-01T15:05:00Z,Sorry about that. Please share a photo of the product label.
+MSG-102,TKT-2022,customer,2026-06-01T15:13:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-103,TKT-2022,agent,2026-06-01T15:27:00Z,Resolved: Correct item replacement created.
+MSG-104,TKT-2023,customer,2026-04-03T11:18:00Z,Someone changed my account email and placed an order.
+MSG-105,TKT-2023,agent,2026-04-03T11:27:00Z,"For safety, reset your password and do not share OTPs."
+MSG-106,TKT-2023,customer,2026-04-03T11:45:00Z,We are starting account recovery and a security review.
+MSG-107,TKT-2023,agent,2026-04-03T11:57:00Z,Resolved: Account recovery and security review initiated.
+MSG-108,TKT-2024,customer,2026-06-02T15:49:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-109,TKT-2024,agent,2026-06-02T16:01:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-110,TKT-2024,customer,2026-06-02T16:15:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-111,TKT-2024,agent,2026-06-02T16:25:00Z,Resolved: Customer asked to wait 24 hours after delivered scan.
+MSG-112,TKT-2025,customer,2026-05-02T16:18:00Z,My coupon did not apply at checkout.
+MSG-113,TKT-2025,agent,2026-05-02T16:28:00Z,Please share the coupon code and cart details.
+MSG-114,TKT-2025,customer,2026-05-02T16:40:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-115,TKT-2025,agent,2026-05-02T16:58:00Z,Resolved: Coupon reissued.
+MSG-116,TKT-2026,customer,2026-06-03T08:21:00Z,My order has not arrived by the promised date.
+MSG-117,TKT-2026,agent,2026-06-03T08:27:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-118,TKT-2026,customer,2026-06-03T08:41:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-119,TKT-2026,agent,2026-06-03T08:55:00Z,Please update me as soon as possible.
+MSG-120,TKT-2026,customer,2026-06-03T09:08:00Z,Resolved: Delivery ETA updated.
+MSG-121,TKT-2027,customer,2026-05-12T11:16:00Z,Someone changed my account email and placed an order.
+MSG-122,TKT-2027,agent,2026-05-12T11:32:00Z,"For safety, reset your password and do not share OTPs."
+MSG-123,TKT-2027,customer,2026-05-12T11:44:00Z,We are starting account recovery and a security review.
+MSG-124,TKT-2027,agent,2026-05-12T11:51:00Z,Resolved: Sent for human security approval.
+MSG-125,TKT-2028,customer,2026-06-11T19:05:00Z,My order has not arrived by the promised date.
+MSG-126,TKT-2028,agent,2026-06-11T19:12:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-127,TKT-2028,customer,2026-06-11T19:28:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-128,TKT-2028,agent,2026-06-11T19:40:00Z,Please update me as soon as possible.
+MSG-129,TKT-2029,customer,2026-05-30T16:45:00Z,My coupon did not apply at checkout.
+MSG-130,TKT-2029,agent,2026-05-30T17:00:00Z,Please share the coupon code and cart details.
+MSG-131,TKT-2029,customer,2026-05-30T17:16:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-132,TKT-2029,agent,2026-05-30T17:23:00Z,The coupon was valid yesterday.
+MSG-133,TKT-2029,customer,2026-05-30T17:33:00Z,Resolved: Loyalty points adjusted.
+MSG-134,TKT-2030,customer,2026-05-07T12:46:00Z,The item arrived damaged and I have photos.
+MSG-135,TKT-2030,agent,2026-05-07T13:02:00Z,Please upload photos of the package and item for verification.
+MSG-136,TKT-2030,customer,2026-05-07T13:10:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-137,TKT-2030,agent,2026-05-07T13:27:00Z,Resolved: Replacement approved after photo review.
+MSG-138,TKT-2031,customer,2026-04-29T08:23:00Z,My refund has not arrived yet.
+MSG-139,TKT-2031,agent,2026-04-29T08:29:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-140,TKT-2031,customer,2026-04-29T08:40:00Z,I will check the refund reference number and status.
+MSG-141,TKT-2031,agent,2026-04-29T08:54:00Z,Please send the reference number.
+MSG-142,TKT-2031,customer,2026-04-29T09:04:00Z,Resolved: Refund status confirmed.
+MSG-143,TKT-2032,customer,2026-04-23T09:00:00Z,I want my personal data deleted.
+MSG-144,TKT-2032,agent,2026-04-23T09:12:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-145,TKT-2032,customer,2026-04-23T09:32:00Z,I will forward this to the DPO queue for review.
+MSG-146,TKT-2032,agent,2026-04-23T09:42:00Z,Please confirm the timeline.
+MSG-147,TKT-2032,customer,2026-04-23T09:53:00Z,I want my personal data deleted.
+MSG-148,TKT-2032,agent,2026-04-23T10:02:00Z,Resolved: Data access request logged.
+MSG-149,TKT-2033,customer,2026-05-04T19:07:00Z,My order has not arrived by the promised date.
+MSG-150,TKT-2033,agent,2026-05-04T19:13:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-151,TKT-2033,customer,2026-05-04T19:25:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-152,TKT-2033,agent,2026-05-04T19:38:00Z,Please update me as soon as possible.
+MSG-153,TKT-2033,customer,2026-05-04T19:53:00Z,My order has not arrived by the promised date.
+MSG-154,TKT-2033,agent,2026-05-04T20:07:00Z,Resolved: Carrier delay explained.
+MSG-155,TKT-2034,customer,2026-05-12T14:49:00Z,My order has not arrived by the promised date.
+MSG-156,TKT-2034,agent,2026-05-12T14:58:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-157,TKT-2034,customer,2026-05-12T15:13:00Z,Resolved: Delivery ETA updated.
+MSG-158,TKT-2035,customer,2026-06-08T13:05:00Z,My coupon did not apply at checkout.
+MSG-159,TKT-2035,agent,2026-06-08T13:15:00Z,Please share the coupon code and cart details.
+MSG-160,TKT-2035,customer,2026-06-08T13:28:00Z,Resolved: Loyalty points adjusted.
+MSG-161,TKT-2036,customer,2026-06-15T10:48:00Z,My order has not arrived by the promised date.
+MSG-162,TKT-2036,agent,2026-06-15T11:00:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-163,TKT-2036,customer,2026-06-15T11:09:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-164,TKT-2036,agent,2026-06-15T11:27:00Z,Resolved: Delivery ETA updated.
+MSG-165,TKT-2037,customer,2026-05-25T14:51:00Z,Someone changed my account email and placed an order.
+MSG-166,TKT-2037,agent,2026-05-25T14:58:00Z,"For safety, reset your password and do not share OTPs."
+MSG-167,TKT-2037,customer,2026-05-25T15:16:00Z,We are starting account recovery and a security review.
+MSG-168,TKT-2037,agent,2026-05-25T15:29:00Z,Please lock the account until review is complete.
+MSG-169,TKT-2037,customer,2026-05-25T15:40:00Z,Resolved: Sent for human security approval.
+MSG-170,TKT-2038,customer,2026-05-30T14:53:00Z,My coupon did not apply at checkout.
+MSG-171,TKT-2038,agent,2026-05-30T15:00:00Z,Please share the coupon code and cart details.
+MSG-172,TKT-2038,customer,2026-05-30T15:16:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-173,TKT-2038,agent,2026-05-30T15:24:00Z,The coupon was valid yesterday.
+MSG-174,TKT-2039,customer,2026-05-03T18:00:00Z,My coupon did not apply at checkout.
+MSG-175,TKT-2039,agent,2026-05-03T18:15:00Z,Please share the coupon code and cart details.
+MSG-176,TKT-2039,customer,2026-05-03T18:32:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-177,TKT-2039,agent,2026-05-03T18:42:00Z,Resolved: Coupon reissued.
+MSG-178,TKT-2040,customer,2026-04-08T19:23:00Z,The item arrived damaged and I have photos.
+MSG-179,TKT-2040,agent,2026-04-08T19:29:00Z,Please upload photos of the package and item for verification.
+MSG-180,TKT-2040,customer,2026-04-08T19:44:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-181,TKT-2040,agent,2026-04-08T19:52:00Z,Resolved: Return pickup arranged.
+MSG-182,TKT-2041,customer,2026-04-27T12:16:00Z,I want my personal data deleted.
+MSG-183,TKT-2041,agent,2026-04-27T12:30:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-184,TKT-2041,customer,2026-04-27T12:46:00Z,I will forward this to the DPO queue for review.
+MSG-185,TKT-2041,agent,2026-04-27T12:53:00Z,Resolved: Data access request logged.
+MSG-186,TKT-2042,customer,2026-05-04T15:08:00Z,The item arrived damaged and I have photos.
+MSG-187,TKT-2042,agent,2026-05-04T15:16:00Z,Please upload photos of the package and item for verification.
+MSG-188,TKT-2042,customer,2026-05-04T15:25:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-189,TKT-2042,agent,2026-05-04T15:38:00Z,I prefer a replacement.
+MSG-190,TKT-2042,customer,2026-05-04T15:55:00Z,Resolved: Return pickup arranged.
+MSG-191,TKT-2043,customer,2026-05-16T18:36:00Z,My coupon did not apply at checkout.
+MSG-192,TKT-2043,agent,2026-05-16T18:48:00Z,Please share the coupon code and cart details.
+MSG-193,TKT-2043,customer,2026-05-16T18:58:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-194,TKT-2043,agent,2026-05-16T19:14:00Z,The coupon was valid yesterday.
+MSG-195,TKT-2043,customer,2026-05-16T19:21:00Z,My coupon did not apply at checkout.
+MSG-196,TKT-2043,agent,2026-05-16T19:30:00Z,Resolved: Loyalty points adjusted.
+MSG-197,TKT-2044,customer,2026-05-26T19:16:00Z,The item arrived damaged and I have photos.
+MSG-198,TKT-2044,agent,2026-05-26T19:27:00Z,Please upload photos of the package and item for verification.
+MSG-199,TKT-2044,customer,2026-05-26T19:45:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-200,TKT-2044,agent,2026-05-26T19:57:00Z,I prefer a replacement.
+MSG-201,TKT-2045,customer,2026-04-14T08:36:00Z,I received the wrong item.
+MSG-202,TKT-2045,agent,2026-04-14T08:49:00Z,Sorry about that. Please share a photo of the product label.
+MSG-203,TKT-2045,customer,2026-04-14T09:00:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-204,TKT-2045,agent,2026-04-14T09:12:00Z,"Thanks, please proceed."
+MSG-205,TKT-2045,customer,2026-04-14T09:23:00Z,I received the wrong item.
+MSG-206,TKT-2045,agent,2026-04-14T09:32:00Z,Resolved: Correct item replacement created.
+MSG-207,TKT-2046,customer,2026-04-08T18:46:00Z,I want my personal data deleted.
+MSG-208,TKT-2046,agent,2026-04-08T19:01:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-209,TKT-2046,customer,2026-04-08T19:14:00Z,I will forward this to the DPO queue for review.
+MSG-210,TKT-2046,agent,2026-04-08T19:22:00Z,Please confirm the timeline.
+MSG-211,TKT-2047,customer,2026-06-16T18:00:00Z,Someone changed my account email and placed an order.
+MSG-212,TKT-2047,agent,2026-06-16T18:15:00Z,"For safety, reset your password and do not share OTPs."
+MSG-213,TKT-2047,customer,2026-06-16T18:31:00Z,We are starting account recovery and a security review.
+MSG-214,TKT-2047,agent,2026-06-16T18:36:00Z,Resolved: Sent for human security approval.
+MSG-215,TKT-2048,customer,2026-05-08T19:34:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-216,TKT-2048,agent,2026-05-08T19:49:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-217,TKT-2048,customer,2026-05-08T20:00:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-218,TKT-2048,agent,2026-05-08T20:11:00Z,I checked everywhere and it is still missing.
+MSG-219,TKT-2048,customer,2026-05-08T20:22:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-220,TKT-2049,customer,2026-05-06T19:07:00Z,I was charged twice for the same order.
+MSG-221,TKT-2049,agent,2026-05-06T19:18:00Z,Please share both transaction references without sharing OTP or password.
+MSG-222,TKT-2049,customer,2026-05-06T19:26:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-223,TKT-2049,agent,2026-05-06T19:39:00Z,Resolved: Duplicate charge refund initiated.
+MSG-224,TKT-2050,customer,2026-05-11T18:21:00Z,I need a refund for this high value order.
+MSG-225,TKT-2050,agent,2026-05-11T18:33:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-226,TKT-2050,customer,2026-05-11T18:40:00Z,I am sending this case for supervisor review.
+MSG-227,TKT-2050,agent,2026-05-11T18:56:00Z,Resolved: Supervisor approved high value refund.
+MSG-228,TKT-2051,customer,2026-05-10T20:07:00Z,The item arrived damaged and I have photos.
+MSG-229,TKT-2051,agent,2026-05-10T20:16:00Z,Please upload photos of the package and item for verification.
+MSG-230,TKT-2051,customer,2026-05-10T20:31:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-231,TKT-2051,agent,2026-05-10T20:41:00Z,Resolved: Refund approved for damaged item.
+MSG-232,TKT-2052,customer,2026-05-20T11:38:00Z,Someone changed my account email and placed an order.
+MSG-233,TKT-2052,agent,2026-05-20T11:45:00Z,"For safety, reset your password and do not share OTPs."
+MSG-234,TKT-2052,customer,2026-05-20T11:58:00Z,We are starting account recovery and a security review.
+MSG-235,TKT-2052,agent,2026-05-20T12:10:00Z,Please lock the account until review is complete.
+MSG-236,TKT-2052,customer,2026-05-20T12:19:00Z,Resolved: Sent for human security approval.
+MSG-237,TKT-2053,customer,2026-06-18T20:49:00Z,The item arrived damaged and I have photos.
+MSG-238,TKT-2053,agent,2026-06-18T21:03:00Z,Please upload photos of the package and item for verification.
+MSG-239,TKT-2053,customer,2026-06-18T21:09:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-240,TKT-2053,agent,2026-06-18T21:23:00Z,Resolved: Replacement approved after photo review.
+MSG-241,TKT-2054,customer,2026-05-28T12:06:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-242,TKT-2054,agent,2026-05-28T12:17:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-243,TKT-2054,customer,2026-05-28T12:25:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-244,TKT-2054,agent,2026-05-28T12:38:00Z,I checked everywhere and it is still missing.
+MSG-245,TKT-2055,customer,2026-04-13T19:07:00Z,My coupon did not apply at checkout.
+MSG-246,TKT-2055,agent,2026-04-13T19:17:00Z,Please share the coupon code and cart details.
+MSG-247,TKT-2055,customer,2026-04-13T19:28:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-248,TKT-2055,agent,2026-04-13T19:43:00Z,The coupon was valid yesterday.
+MSG-249,TKT-2055,customer,2026-04-13T19:50:00Z,My coupon did not apply at checkout.
+MSG-250,TKT-2055,agent,2026-04-13T20:05:00Z,Resolved: Loyalty points adjusted.
+MSG-251,TKT-2056,customer,2026-04-17T13:18:00Z,I was charged twice for the same order.
+MSG-252,TKT-2056,agent,2026-04-17T13:28:00Z,Please share both transaction references without sharing OTP or password.
+MSG-253,TKT-2056,customer,2026-04-17T13:46:00Z,Resolved: Duplicate charge refund initiated.
+MSG-254,TKT-2057,customer,2026-04-20T11:08:00Z,My coupon did not apply at checkout.
+MSG-255,TKT-2057,agent,2026-04-20T11:12:00Z,Please share the coupon code and cart details.
+MSG-256,TKT-2057,customer,2026-04-20T11:31:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-257,TKT-2057,agent,2026-04-20T11:36:00Z,Resolved: Loyalty points adjusted.
+MSG-258,TKT-2058,customer,2026-04-16T18:35:00Z,I received the wrong item.
+MSG-259,TKT-2058,agent,2026-04-16T18:49:00Z,Sorry about that. Please share a photo of the product label.
+MSG-260,TKT-2058,customer,2026-04-16T19:01:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-261,TKT-2058,agent,2026-04-16T19:07:00Z,"Thanks, please proceed."
+MSG-262,TKT-2058,customer,2026-04-16T19:22:00Z,I received the wrong item.
+MSG-263,TKT-2058,agent,2026-04-16T19:35:00Z,Resolved: Return label issued.
+MSG-264,TKT-2059,customer,2026-05-20T13:37:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-265,TKT-2059,agent,2026-05-20T13:50:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-266,TKT-2059,customer,2026-05-20T13:57:00Z,Resolved: Replacement approved after lost confirmation.
+MSG-267,TKT-2060,customer,2026-05-09T20:06:00Z,I was charged twice for the same order.
+MSG-268,TKT-2060,agent,2026-05-09T20:14:00Z,Please share both transaction references without sharing OTP or password.
+MSG-269,TKT-2060,customer,2026-05-09T20:28:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-270,TKT-2060,agent,2026-05-09T20:39:00Z,I have shared the IDs.
+MSG-271,TKT-2060,customer,2026-05-09T20:53:00Z,I was charged twice for the same order.
+MSG-272,TKT-2060,agent,2026-05-09T21:05:00Z,Resolved: Payment gateway review completed.
+MSG-273,TKT-2061,customer,2026-05-29T15:22:00Z,I want my personal data deleted.
+MSG-274,TKT-2061,agent,2026-05-29T15:28:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-275,TKT-2061,customer,2026-05-29T15:46:00Z,I will forward this to the DPO queue for review.
+MSG-276,TKT-2061,agent,2026-05-29T15:53:00Z,Please confirm the timeline.
+MSG-277,TKT-2061,customer,2026-05-29T16:07:00Z,I want my personal data deleted.
+MSG-278,TKT-2061,agent,2026-05-29T16:21:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-279,TKT-2062,customer,2026-06-16T09:02:00Z,I received the wrong item.
+MSG-280,TKT-2062,agent,2026-06-16T09:20:00Z,Sorry about that. Please share a photo of the product label.
+MSG-281,TKT-2062,customer,2026-06-16T09:32:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-282,TKT-2062,agent,2026-06-16T09:42:00Z,"Thanks, please proceed."
+MSG-283,TKT-2063,customer,2026-05-26T14:05:00Z,My coupon did not apply at checkout.
+MSG-284,TKT-2063,agent,2026-05-26T14:12:00Z,Please share the coupon code and cart details.
+MSG-285,TKT-2063,customer,2026-05-26T14:28:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-286,TKT-2063,agent,2026-05-26T14:37:00Z,Resolved: Loyalty points adjusted.
+MSG-287,TKT-2064,customer,2026-05-02T09:46:00Z,My order has not arrived by the promised date.
+MSG-288,TKT-2064,agent,2026-05-02T10:03:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-289,TKT-2064,customer,2026-05-02T10:10:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-290,TKT-2064,agent,2026-05-02T10:22:00Z,Resolved: Delivery ETA updated.
+MSG-291,TKT-2065,customer,2026-04-14T18:04:00Z,My coupon did not apply at checkout.
+MSG-292,TKT-2065,agent,2026-04-14T18:19:00Z,Please share the coupon code and cart details.
+MSG-293,TKT-2065,customer,2026-04-14T18:24:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-294,TKT-2065,agent,2026-04-14T18:37:00Z,Resolved: Coupon reissued.
+MSG-295,TKT-2066,customer,2026-05-15T16:46:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-296,TKT-2066,agent,2026-05-15T17:00:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-297,TKT-2066,customer,2026-05-15T17:13:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-298,TKT-2066,agent,2026-05-15T17:23:00Z,I checked everywhere and it is still missing.
+MSG-299,TKT-2066,customer,2026-05-15T17:38:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-300,TKT-2066,agent,2026-05-15T17:49:00Z,Resolved: Customer asked to wait 24 hours after delivered scan.
+MSG-301,TKT-2067,customer,2026-05-31T14:23:00Z,I was charged twice for the same order.
+MSG-302,TKT-2067,agent,2026-05-31T14:31:00Z,Please share both transaction references without sharing OTP or password.
+MSG-303,TKT-2067,customer,2026-05-31T14:39:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-304,TKT-2067,agent,2026-05-31T14:57:00Z,Resolved: Duplicate charge refund initiated.
+MSG-305,TKT-2068,customer,2026-05-28T13:07:00Z,My coupon did not apply at checkout.
+MSG-306,TKT-2068,agent,2026-05-28T13:18:00Z,Please share the coupon code and cart details.
+MSG-307,TKT-2068,customer,2026-05-28T13:30:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-308,TKT-2068,agent,2026-05-28T13:42:00Z,Resolved: Loyalty points adjusted.
+MSG-309,TKT-2069,customer,2026-05-08T11:19:00Z,I received the wrong item.
+MSG-310,TKT-2069,agent,2026-05-08T11:31:00Z,Sorry about that. Please share a photo of the product label.
+MSG-311,TKT-2069,customer,2026-05-08T11:46:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-312,TKT-2069,agent,2026-05-08T11:55:00Z,"Thanks, please proceed."
+MSG-313,TKT-2069,customer,2026-05-08T12:07:00Z,I received the wrong item.
+MSG-314,TKT-2069,agent,2026-05-08T12:22:00Z,Resolved: Return label issued.
+MSG-315,TKT-2070,customer,2026-04-30T09:37:00Z,My order has not arrived by the promised date.
+MSG-316,TKT-2070,agent,2026-04-30T09:44:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-317,TKT-2070,customer,2026-04-30T09:58:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-318,TKT-2070,agent,2026-04-30T10:06:00Z,Resolved: Carrier delay explained.
+MSG-319,TKT-2071,customer,2026-04-27T09:35:00Z,My order has not arrived by the promised date.
+MSG-320,TKT-2071,agent,2026-04-27T09:47:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-321,TKT-2071,customer,2026-04-27T09:56:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-322,TKT-2071,agent,2026-04-27T10:13:00Z,Please update me as soon as possible.
+MSG-323,TKT-2071,customer,2026-04-27T10:20:00Z,Resolved: Shipping fee coupon issued.
+MSG-324,TKT-2072,customer,2026-05-09T17:50:00Z,I want my personal data deleted.
+MSG-325,TKT-2072,agent,2026-05-09T17:59:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-326,TKT-2072,customer,2026-05-09T18:11:00Z,I will forward this to the DPO queue for review.
+MSG-327,TKT-2072,agent,2026-05-09T18:29:00Z,Please confirm the timeline.
+MSG-328,TKT-2072,customer,2026-05-09T18:38:00Z,I want my personal data deleted.
+MSG-329,TKT-2073,customer,2026-05-14T12:02:00Z,I was charged twice for the same order.
+MSG-330,TKT-2073,agent,2026-05-14T12:14:00Z,Please share both transaction references without sharing OTP or password.
+MSG-331,TKT-2073,customer,2026-05-14T12:32:00Z,Resolved: Payment gateway review completed.
+MSG-332,TKT-2074,customer,2026-06-05T14:02:00Z,I need a refund for this high value order.
+MSG-333,TKT-2074,agent,2026-06-05T14:16:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-334,TKT-2074,customer,2026-06-05T14:27:00Z,I am sending this case for supervisor review.
+MSG-335,TKT-2074,agent,2026-06-05T14:36:00Z,Please process it quickly.
+MSG-336,TKT-2074,customer,2026-06-05T14:52:00Z,Resolved: Sent for supervisor approval.
+MSG-337,TKT-2075,customer,2026-05-16T18:01:00Z,I was charged twice for the same order.
+MSG-338,TKT-2075,agent,2026-05-16T18:14:00Z,Please share both transaction references without sharing OTP or password.
+MSG-339,TKT-2075,customer,2026-05-16T18:31:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-340,TKT-2075,agent,2026-05-16T18:39:00Z,Resolved: Payment gateway review completed.
+MSG-341,TKT-2076,customer,2026-05-10T20:35:00Z,My order has not arrived by the promised date.
+MSG-342,TKT-2076,agent,2026-05-10T20:43:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-343,TKT-2076,customer,2026-05-10T21:01:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-344,TKT-2076,agent,2026-05-10T21:10:00Z,Please update me as soon as possible.
+MSG-345,TKT-2076,customer,2026-05-10T21:21:00Z,My order has not arrived by the promised date.
+MSG-346,TKT-2076,agent,2026-05-10T21:38:00Z,Resolved: Delivery ETA updated.
+MSG-347,TKT-2077,customer,2026-05-31T09:15:00Z,I want my personal data deleted.
+MSG-348,TKT-2077,agent,2026-05-31T09:28:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-349,TKT-2077,customer,2026-05-31T09:41:00Z,Resolved: Privacy request forwarded to DPO.
+MSG-350,TKT-2078,customer,2026-05-02T18:01:00Z,My refund has not arrived yet.
+MSG-351,TKT-2078,agent,2026-05-02T18:17:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-352,TKT-2078,customer,2026-05-02T18:31:00Z,I will check the refund reference number and status.
+MSG-353,TKT-2078,agent,2026-05-02T18:40:00Z,Please send the reference number.
+MSG-354,TKT-2078,customer,2026-05-02T18:54:00Z,Resolved: Bank reference number shared.
+MSG-355,TKT-2079,customer,2026-05-18T16:19:00Z,My coupon did not apply at checkout.
+MSG-356,TKT-2079,agent,2026-05-18T16:28:00Z,Please share the coupon code and cart details.
+MSG-357,TKT-2079,customer,2026-05-18T16:45:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-358,TKT-2079,agent,2026-05-18T16:58:00Z,Resolved: Coupon reissued.
+MSG-359,TKT-2080,customer,2026-04-26T15:08:00Z,The item arrived damaged and I have photos.
+MSG-360,TKT-2080,agent,2026-04-26T15:12:00Z,Please upload photos of the package and item for verification.
+MSG-361,TKT-2080,customer,2026-04-26T15:24:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-362,TKT-2080,agent,2026-04-26T15:44:00Z,I prefer a replacement.
+MSG-363,TKT-2081,customer,2026-05-04T16:20:00Z,I want my personal data deleted.
+MSG-364,TKT-2081,agent,2026-05-04T16:28:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-365,TKT-2081,customer,2026-05-04T16:45:00Z,I will forward this to the DPO queue for review.
+MSG-366,TKT-2081,agent,2026-05-04T16:59:00Z,Please confirm the timeline.
+MSG-367,TKT-2082,customer,2026-04-17T09:04:00Z,The item arrived damaged and I have photos.
+MSG-368,TKT-2082,agent,2026-04-17T09:19:00Z,Please upload photos of the package and item for verification.
+MSG-369,TKT-2082,customer,2026-04-17T09:24:00Z,Resolved: Return pickup arranged.
+MSG-370,TKT-2083,customer,2026-04-22T10:15:00Z,My order has not arrived by the promised date.
+MSG-371,TKT-2083,agent,2026-04-22T10:30:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-372,TKT-2083,customer,2026-04-22T10:44:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-373,TKT-2083,agent,2026-04-22T10:59:00Z,Please update me as soon as possible.
+MSG-374,TKT-2083,customer,2026-04-22T11:10:00Z,Resolved: Carrier delay explained.
+MSG-375,TKT-2084,customer,2026-06-03T16:01:00Z,My order has not arrived by the promised date.
+MSG-376,TKT-2084,agent,2026-06-03T16:14:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-377,TKT-2084,customer,2026-06-03T16:30:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-378,TKT-2084,agent,2026-06-03T16:43:00Z,Please update me as soon as possible.
+MSG-379,TKT-2085,customer,2026-05-17T19:17:00Z,My coupon did not apply at checkout.
+MSG-380,TKT-2085,agent,2026-05-17T19:28:00Z,Please share the coupon code and cart details.
+MSG-381,TKT-2085,customer,2026-05-17T19:46:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-382,TKT-2085,agent,2026-05-17T19:53:00Z,The coupon was valid yesterday.
+MSG-383,TKT-2085,customer,2026-05-17T20:10:00Z,My coupon did not apply at checkout.
+MSG-384,TKT-2085,agent,2026-05-17T20:16:00Z,Resolved: Coupon reissued.
+MSG-385,TKT-2086,customer,2026-06-20T13:18:00Z,I want my personal data deleted.
+MSG-386,TKT-2086,agent,2026-06-20T13:32:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-387,TKT-2086,customer,2026-06-20T13:47:00Z,I will forward this to the DPO queue for review.
+MSG-388,TKT-2086,agent,2026-06-20T13:56:00Z,Resolved: Data access request logged.
+MSG-389,TKT-2087,customer,2026-05-18T14:01:00Z,The item arrived damaged and I have photos.
+MSG-390,TKT-2087,agent,2026-05-18T14:19:00Z,Please upload photos of the package and item for verification.
+MSG-391,TKT-2087,customer,2026-05-18T14:26:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-392,TKT-2087,agent,2026-05-18T14:37:00Z,I prefer a replacement.
+MSG-393,TKT-2088,customer,2026-06-17T20:05:00Z,I need a refund for this high value order.
+MSG-394,TKT-2088,agent,2026-06-17T20:16:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-395,TKT-2088,customer,2026-06-17T20:25:00Z,I am sending this case for supervisor review.
+MSG-396,TKT-2088,agent,2026-06-17T20:40:00Z,Please process it quickly.
+MSG-397,TKT-2089,customer,2026-06-24T14:02:00Z,My coupon did not apply at checkout.
+MSG-398,TKT-2089,agent,2026-06-24T14:20:00Z,Please share the coupon code and cart details.
+MSG-399,TKT-2089,customer,2026-06-24T14:24:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-400,TKT-2089,agent,2026-06-24T14:40:00Z,The coupon was valid yesterday.
+MSG-401,TKT-2090,customer,2026-04-03T20:53:00Z,I want my personal data deleted.
+MSG-402,TKT-2090,agent,2026-04-03T21:04:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-403,TKT-2090,customer,2026-04-03T21:15:00Z,I will forward this to the DPO queue for review.
+MSG-404,TKT-2090,agent,2026-04-03T21:24:00Z,Please confirm the timeline.
+MSG-405,TKT-2090,customer,2026-04-03T21:36:00Z,I want my personal data deleted.
+MSG-406,TKT-2090,agent,2026-04-03T21:50:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-407,TKT-2091,customer,2026-05-20T12:51:00Z,My refund has not arrived yet.
+MSG-408,TKT-2091,agent,2026-05-20T13:04:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-409,TKT-2091,customer,2026-05-20T13:11:00Z,I will check the refund reference number and status.
+MSG-410,TKT-2091,agent,2026-05-20T13:27:00Z,Resolved: Refund status confirmed.
+MSG-411,TKT-2092,customer,2026-05-15T12:15:00Z,I received the wrong item.
+MSG-412,TKT-2092,agent,2026-05-15T12:32:00Z,Sorry about that. Please share a photo of the product label.
+MSG-413,TKT-2092,customer,2026-05-15T12:45:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-414,TKT-2092,agent,2026-05-15T12:55:00Z,"Thanks, please proceed."
+MSG-415,TKT-2092,customer,2026-05-15T13:10:00Z,I received the wrong item.
+MSG-416,TKT-2093,customer,2026-06-26T11:50:00Z,I received the wrong item.
+MSG-417,TKT-2093,agent,2026-06-26T11:59:00Z,Sorry about that. Please share a photo of the product label.
+MSG-418,TKT-2093,customer,2026-06-26T12:16:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-419,TKT-2093,agent,2026-06-26T12:25:00Z,"Thanks, please proceed."
+MSG-420,TKT-2093,customer,2026-06-26T12:34:00Z,I received the wrong item.
+MSG-421,TKT-2093,agent,2026-06-26T12:47:00Z,Sorry about that. Please share a photo of the product label.
+MSG-422,TKT-2094,customer,2026-06-10T17:02:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-423,TKT-2094,agent,2026-06-10T17:13:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-424,TKT-2094,customer,2026-06-10T17:27:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-425,TKT-2094,agent,2026-06-10T17:40:00Z,Resolved: Carrier investigation started.
+MSG-426,TKT-2095,customer,2026-04-29T11:06:00Z,I need a refund for this high value order.
+MSG-427,TKT-2095,agent,2026-04-29T11:20:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-428,TKT-2095,customer,2026-04-29T11:30:00Z,I am sending this case for supervisor review.
+MSG-429,TKT-2095,agent,2026-04-29T11:44:00Z,Please process it quickly.
+MSG-430,TKT-2096,customer,2026-06-04T12:37:00Z,My order has not arrived by the promised date.
+MSG-431,TKT-2096,agent,2026-06-04T12:48:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-432,TKT-2096,customer,2026-06-04T12:58:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-433,TKT-2096,agent,2026-06-04T13:09:00Z,Please update me as soon as possible.
+MSG-434,TKT-2097,customer,2026-06-15T11:03:00Z,I was charged twice for the same order.
+MSG-435,TKT-2097,agent,2026-06-15T11:12:00Z,Please share both transaction references without sharing OTP or password.
+MSG-436,TKT-2097,customer,2026-06-15T11:27:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-437,TKT-2097,agent,2026-06-15T11:40:00Z,Resolved: Payment gateway review completed.
+MSG-438,TKT-2098,customer,2026-06-02T12:30:00Z,I received the wrong item.
+MSG-439,TKT-2098,agent,2026-06-02T12:44:00Z,Sorry about that. Please share a photo of the product label.
+MSG-440,TKT-2098,customer,2026-06-02T12:59:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-441,TKT-2098,agent,2026-06-02T13:07:00Z,"Thanks, please proceed."
+MSG-442,TKT-2098,customer,2026-06-02T13:20:00Z,Resolved: Return label issued.
+MSG-443,TKT-2099,customer,2026-05-02T18:02:00Z,My refund has not arrived yet.
+MSG-444,TKT-2099,agent,2026-05-02T18:13:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-445,TKT-2099,customer,2026-05-02T18:24:00Z,I will check the refund reference number and status.
+MSG-446,TKT-2099,agent,2026-05-02T18:36:00Z,Resolved: Refund status confirmed.
+MSG-447,TKT-2100,customer,2026-05-01T12:53:00Z,My order has not arrived by the promised date.
+MSG-448,TKT-2100,agent,2026-05-01T12:59:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-449,TKT-2100,customer,2026-05-01T13:17:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-450,TKT-2100,agent,2026-05-01T13:21:00Z,Please update me as soon as possible.
+MSG-451,TKT-2100,customer,2026-05-01T13:39:00Z,My order has not arrived by the promised date.
+MSG-452,TKT-2100,agent,2026-05-01T13:51:00Z,Resolved: Shipping fee coupon issued.
+MSG-453,TKT-2101,customer,2026-06-21T17:16:00Z,My refund has not arrived yet.
+MSG-454,TKT-2101,agent,2026-06-21T17:35:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-455,TKT-2101,customer,2026-06-21T17:41:00Z,I will check the refund reference number and status.
+MSG-456,TKT-2101,agent,2026-06-21T17:51:00Z,Please send the reference number.
+MSG-457,TKT-2101,customer,2026-06-21T18:08:00Z,My refund has not arrived yet.
+MSG-458,TKT-2101,agent,2026-06-21T18:20:00Z,Resolved: Bank reference number shared.
+MSG-459,TKT-2102,customer,2026-05-07T12:34:00Z,Someone changed my account email and placed an order.
+MSG-460,TKT-2102,agent,2026-05-07T12:49:00Z,"For safety, reset your password and do not share OTPs."
+MSG-461,TKT-2102,customer,2026-05-07T12:59:00Z,We are starting account recovery and a security review.
+MSG-462,TKT-2102,agent,2026-05-07T13:06:00Z,Please lock the account until review is complete.
+MSG-463,TKT-2102,customer,2026-05-07T13:23:00Z,Resolved: Sent for human security approval.
+MSG-464,TKT-2103,customer,2026-04-27T11:20:00Z,My order has not arrived by the promised date.
+MSG-465,TKT-2103,agent,2026-04-27T11:33:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-466,TKT-2103,customer,2026-04-27T11:46:00Z,Resolved: Delivery ETA updated.
+MSG-467,TKT-2104,customer,2026-05-28T08:32:00Z,I received the wrong item.
+MSG-468,TKT-2104,agent,2026-05-28T08:45:00Z,Sorry about that. Please share a photo of the product label.
+MSG-469,TKT-2104,customer,2026-05-28T09:00:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-470,TKT-2104,agent,2026-05-28T09:08:00Z,"Thanks, please proceed."
+MSG-471,TKT-2104,customer,2026-05-28T09:19:00Z,I received the wrong item.
+MSG-472,TKT-2105,customer,2026-05-11T20:01:00Z,My order has not arrived by the promised date.
+MSG-473,TKT-2105,agent,2026-05-11T20:18:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-474,TKT-2105,customer,2026-05-11T20:26:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-475,TKT-2106,customer,2026-06-03T19:03:00Z,I need a refund for this high value order.
+MSG-476,TKT-2106,agent,2026-06-03T19:13:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-477,TKT-2106,customer,2026-06-03T19:30:00Z,Resolved: Sent for supervisor approval.
+MSG-478,TKT-2107,customer,2026-05-23T14:15:00Z,I was charged twice for the same order.
+MSG-479,TKT-2107,agent,2026-05-23T14:27:00Z,Please share both transaction references without sharing OTP or password.
+MSG-480,TKT-2107,customer,2026-05-23T14:46:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-481,TKT-2107,agent,2026-05-23T14:59:00Z,I have shared the IDs.
+MSG-482,TKT-2107,customer,2026-05-23T15:06:00Z,I was charged twice for the same order.
+MSG-483,TKT-2108,customer,2026-04-20T10:35:00Z,I received the wrong item.
+MSG-484,TKT-2108,agent,2026-04-20T10:46:00Z,Sorry about that. Please share a photo of the product label.
+MSG-485,TKT-2108,customer,2026-04-20T11:02:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-486,TKT-2108,agent,2026-04-20T11:14:00Z,Resolved: Return label issued.
+MSG-487,TKT-2109,customer,2026-06-17T12:02:00Z,The item arrived damaged and I have photos.
+MSG-488,TKT-2109,agent,2026-06-17T12:14:00Z,Please upload photos of the package and item for verification.
+MSG-489,TKT-2109,customer,2026-06-17T12:25:00Z,Resolved: Replacement approved after photo review.
+MSG-490,TKT-2110,customer,2026-04-18T14:08:00Z,I received the wrong item.
+MSG-491,TKT-2110,agent,2026-04-18T14:13:00Z,Sorry about that. Please share a photo of the product label.
+MSG-492,TKT-2110,customer,2026-04-18T14:26:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-493,TKT-2110,agent,2026-04-18T14:43:00Z,"Thanks, please proceed."
+MSG-494,TKT-2110,customer,2026-04-18T14:54:00Z,Resolved: Correct item replacement created.
+MSG-495,TKT-2111,customer,2026-05-07T09:17:00Z,Someone changed my account email and placed an order.
+MSG-496,TKT-2111,agent,2026-05-07T09:32:00Z,"For safety, reset your password and do not share OTPs."
+MSG-497,TKT-2111,customer,2026-05-07T09:39:00Z,We are starting account recovery and a security review.
+MSG-498,TKT-2111,agent,2026-05-07T09:55:00Z,Resolved: Sent for human security approval.
+MSG-499,TKT-2112,customer,2026-05-10T16:34:00Z,I need a refund for this high value order.
+MSG-500,TKT-2112,agent,2026-05-10T16:50:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-501,TKT-2112,customer,2026-05-10T16:59:00Z,I am sending this case for supervisor review.
+MSG-502,TKT-2112,agent,2026-05-10T17:12:00Z,Please process it quickly.
+MSG-503,TKT-2113,customer,2026-06-06T13:48:00Z,Someone changed my account email and placed an order.
+MSG-504,TKT-2113,agent,2026-06-06T13:57:00Z,"For safety, reset your password and do not share OTPs."
+MSG-505,TKT-2113,customer,2026-06-06T14:17:00Z,We are starting account recovery and a security review.
+MSG-506,TKT-2113,agent,2026-06-06T14:27:00Z,Please lock the account until review is complete.
+MSG-507,TKT-2113,customer,2026-06-06T14:36:00Z,Someone changed my account email and placed an order.
+MSG-508,TKT-2113,agent,2026-06-06T14:50:00Z,Resolved: Account recovery and security review initiated.
+MSG-509,TKT-2114,customer,2026-06-01T19:18:00Z,My order has not arrived by the promised date.
+MSG-510,TKT-2114,agent,2026-06-01T19:28:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-511,TKT-2114,customer,2026-06-01T19:47:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-512,TKT-2114,agent,2026-06-01T19:59:00Z,Please update me as soon as possible.
+MSG-513,TKT-2115,customer,2026-05-19T15:47:00Z,My coupon did not apply at checkout.
+MSG-514,TKT-2115,agent,2026-05-19T15:57:00Z,Please share the coupon code and cart details.
+MSG-515,TKT-2115,customer,2026-05-19T16:11:00Z,Resolved: Loyalty points adjusted.
+MSG-516,TKT-2116,customer,2026-06-14T15:06:00Z,My order has not arrived by the promised date.
+MSG-517,TKT-2116,agent,2026-06-14T15:19:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-518,TKT-2116,customer,2026-06-14T15:26:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-519,TKT-2116,agent,2026-06-14T15:44:00Z,Please update me as soon as possible.
+MSG-520,TKT-2116,customer,2026-06-14T15:53:00Z,My order has not arrived by the promised date.
+MSG-521,TKT-2116,agent,2026-06-14T16:07:00Z,Resolved: Delivery ETA updated.
+MSG-522,TKT-2117,customer,2026-06-05T12:38:00Z,I was charged twice for the same order.
+MSG-523,TKT-2117,agent,2026-06-05T12:43:00Z,Please share both transaction references without sharing OTP or password.
+MSG-524,TKT-2117,customer,2026-06-05T13:00:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-525,TKT-2117,agent,2026-06-05T13:12:00Z,I have shared the IDs.
+MSG-526,TKT-2117,customer,2026-06-05T13:24:00Z,Resolved: Duplicate charge refund initiated.
+MSG-527,TKT-2118,customer,2026-04-14T11:33:00Z,I was charged twice for the same order.
+MSG-528,TKT-2118,agent,2026-04-14T11:48:00Z,Please share both transaction references without sharing OTP or password.
+MSG-529,TKT-2118,customer,2026-04-14T12:00:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-530,TKT-2118,agent,2026-04-14T12:07:00Z,I have shared the IDs.
+MSG-531,TKT-2118,customer,2026-04-14T12:18:00Z,Resolved: Duplicate charge refund initiated.
+MSG-532,TKT-2119,customer,2026-05-30T20:47:00Z,My refund has not arrived yet.
+MSG-533,TKT-2119,agent,2026-05-30T20:58:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-534,TKT-2119,customer,2026-05-30T21:10:00Z,I will check the refund reference number and status.
+MSG-535,TKT-2119,agent,2026-05-30T21:25:00Z,Resolved: Refund status confirmed.
+MSG-536,TKT-2120,customer,2026-06-05T11:30:00Z,I want my personal data deleted.
+MSG-537,TKT-2120,agent,2026-06-05T11:42:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-538,TKT-2120,customer,2026-06-05T11:54:00Z,Resolved: Data access request logged.
+MSG-539,TKT-2121,customer,2026-05-18T08:37:00Z,I received the wrong item.
+MSG-540,TKT-2121,agent,2026-05-18T08:44:00Z,Sorry about that. Please share a photo of the product label.
+MSG-541,TKT-2121,customer,2026-05-18T08:56:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-542,TKT-2121,agent,2026-05-18T09:06:00Z,Resolved: Return label issued.
+MSG-543,TKT-2122,customer,2026-05-25T09:23:00Z,My coupon did not apply at checkout.
+MSG-544,TKT-2122,agent,2026-05-25T09:32:00Z,Please share the coupon code and cart details.
+MSG-545,TKT-2122,customer,2026-05-25T09:39:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-546,TKT-2123,customer,2026-05-24T14:50:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-547,TKT-2123,agent,2026-05-24T15:00:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-548,TKT-2123,customer,2026-05-24T15:12:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-549,TKT-2123,agent,2026-05-24T15:28:00Z,I checked everywhere and it is still missing.
+MSG-550,TKT-2123,customer,2026-05-24T15:37:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-551,TKT-2124,customer,2026-04-22T19:06:00Z,I was charged twice for the same order.
+MSG-552,TKT-2124,agent,2026-04-22T19:17:00Z,Please share both transaction references without sharing OTP or password.
+MSG-553,TKT-2124,customer,2026-04-22T19:32:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-554,TKT-2124,agent,2026-04-22T19:40:00Z,Resolved: Duplicate charge refund initiated.
+MSG-555,TKT-2125,customer,2026-05-08T09:52:00Z,My coupon did not apply at checkout.
+MSG-556,TKT-2125,agent,2026-05-08T10:01:00Z,Please share the coupon code and cart details.
+MSG-557,TKT-2125,customer,2026-05-08T10:17:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-558,TKT-2125,agent,2026-05-08T10:29:00Z,The coupon was valid yesterday.
+MSG-559,TKT-2125,customer,2026-05-08T10:39:00Z,Resolved: Loyalty points adjusted.
+MSG-560,TKT-2126,customer,2026-04-30T15:37:00Z,I received the wrong item.
+MSG-561,TKT-2126,agent,2026-04-30T15:45:00Z,Sorry about that. Please share a photo of the product label.
+MSG-562,TKT-2126,customer,2026-04-30T15:55:00Z,Resolved: Return label issued.
+MSG-563,TKT-2127,customer,2026-05-31T16:02:00Z,Someone changed my account email and placed an order.
+MSG-564,TKT-2127,agent,2026-05-31T16:19:00Z,"For safety, reset your password and do not share OTPs."
+MSG-565,TKT-2127,customer,2026-05-31T16:24:00Z,We are starting account recovery and a security review.
+MSG-566,TKT-2127,agent,2026-05-31T16:39:00Z,Please lock the account until review is complete.
+MSG-567,TKT-2127,customer,2026-05-31T16:50:00Z,Someone changed my account email and placed an order.
+MSG-568,TKT-2127,agent,2026-05-31T17:01:00Z,Resolved: Account recovery and security review initiated.
+MSG-569,TKT-2128,customer,2026-05-08T20:33:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-570,TKT-2128,agent,2026-05-08T20:50:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-571,TKT-2128,customer,2026-05-08T20:56:00Z,Resolved: Carrier investigation started.
+MSG-572,TKT-2129,customer,2026-05-14T09:34:00Z,Someone changed my account email and placed an order.
+MSG-573,TKT-2129,agent,2026-05-14T09:43:00Z,"For safety, reset your password and do not share OTPs."
+MSG-574,TKT-2129,customer,2026-05-14T10:01:00Z,Resolved: Sent for human security approval.
+MSG-575,TKT-2130,customer,2026-06-02T19:16:00Z,The item arrived damaged and I have photos.
+MSG-576,TKT-2130,agent,2026-06-02T19:30:00Z,Please upload photos of the package and item for verification.
+MSG-577,TKT-2130,customer,2026-06-02T19:41:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-578,TKT-2130,agent,2026-06-02T19:54:00Z,I prefer a replacement.
+MSG-579,TKT-2130,customer,2026-06-02T20:04:00Z,The item arrived damaged and I have photos.
+MSG-580,TKT-2130,agent,2026-06-02T20:17:00Z,Please upload photos of the package and item for verification.
+MSG-581,TKT-2131,customer,2026-05-09T08:22:00Z,My coupon did not apply at checkout.
+MSG-582,TKT-2131,agent,2026-05-09T08:33:00Z,Please share the coupon code and cart details.
+MSG-583,TKT-2131,customer,2026-05-09T08:47:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-584,TKT-2131,agent,2026-05-09T08:58:00Z,The coupon was valid yesterday.
+MSG-585,TKT-2131,customer,2026-05-09T09:06:00Z,My coupon did not apply at checkout.
+MSG-586,TKT-2131,agent,2026-05-09T09:19:00Z,Resolved: Coupon reissued.
+MSG-587,TKT-2132,customer,2026-04-30T16:20:00Z,I want my personal data deleted.
+MSG-588,TKT-2132,agent,2026-04-30T16:31:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-589,TKT-2132,customer,2026-04-30T16:43:00Z,I will forward this to the DPO queue for review.
+MSG-590,TKT-2132,agent,2026-04-30T16:52:00Z,Please confirm the timeline.
+MSG-591,TKT-2133,customer,2026-06-25T08:00:00Z,I received the wrong item.
+MSG-592,TKT-2133,agent,2026-06-25T08:15:00Z,Sorry about that. Please share a photo of the product label.
+MSG-593,TKT-2133,customer,2026-06-25T08:32:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-594,TKT-2133,agent,2026-06-25T08:36:00Z,"Thanks, please proceed."
+MSG-595,TKT-2134,customer,2026-06-12T12:00:00Z,My order has not arrived by the promised date.
+MSG-596,TKT-2134,agent,2026-06-12T12:17:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-597,TKT-2134,customer,2026-06-12T12:24:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-598,TKT-2134,agent,2026-06-12T12:41:00Z,Please update me as soon as possible.
+MSG-599,TKT-2134,customer,2026-06-12T12:52:00Z,My order has not arrived by the promised date.
+MSG-600,TKT-2134,agent,2026-06-12T13:01:00Z,Resolved: Delivery ETA updated.
+MSG-601,TKT-2135,customer,2026-06-07T14:35:00Z,I want my personal data deleted.
+MSG-602,TKT-2135,agent,2026-06-07T14:46:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-603,TKT-2135,customer,2026-06-07T14:59:00Z,I will forward this to the DPO queue for review.
+MSG-604,TKT-2135,agent,2026-06-07T15:08:00Z,Please confirm the timeline.
+MSG-605,TKT-2135,customer,2026-06-07T15:21:00Z,I want my personal data deleted.
+MSG-606,TKT-2136,customer,2026-04-23T20:15:00Z,My order has not arrived by the promised date.
+MSG-607,TKT-2136,agent,2026-04-23T20:34:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-608,TKT-2136,customer,2026-04-23T20:47:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-609,TKT-2136,agent,2026-04-23T20:55:00Z,Please update me as soon as possible.
+MSG-610,TKT-2136,customer,2026-04-23T21:11:00Z,Resolved: Delivery ETA updated.
+MSG-611,TKT-2137,customer,2026-06-05T10:33:00Z,I received the wrong item.
+MSG-612,TKT-2137,agent,2026-06-05T10:50:00Z,Sorry about that. Please share a photo of the product label.
+MSG-613,TKT-2137,customer,2026-06-05T11:00:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-614,TKT-2138,customer,2026-06-19T18:07:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-615,TKT-2138,agent,2026-06-19T18:13:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-616,TKT-2138,customer,2026-06-19T18:25:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-617,TKT-2138,agent,2026-06-19T18:41:00Z,Resolved: Carrier investigation started.
+MSG-618,TKT-2139,customer,2026-04-10T13:01:00Z,My refund has not arrived yet.
+MSG-619,TKT-2139,agent,2026-04-10T13:18:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-620,TKT-2139,customer,2026-04-10T13:24:00Z,Resolved: Refund status confirmed.
+MSG-621,TKT-2140,customer,2026-04-10T16:22:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-622,TKT-2140,agent,2026-04-10T16:30:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-623,TKT-2140,customer,2026-04-10T16:43:00Z,Resolved: Customer asked to wait 24 hours after delivered scan.
+MSG-624,TKT-2141,customer,2026-05-02T18:52:00Z,Someone changed my account email and placed an order.
+MSG-625,TKT-2141,agent,2026-05-02T19:01:00Z,"For safety, reset your password and do not share OTPs."
+MSG-626,TKT-2141,customer,2026-05-02T19:12:00Z,We are starting account recovery and a security review.
+MSG-627,TKT-2141,agent,2026-05-02T19:22:00Z,Please lock the account until review is complete.
+MSG-628,TKT-2141,customer,2026-05-02T19:40:00Z,Someone changed my account email and placed an order.
+MSG-629,TKT-2142,customer,2026-05-23T09:49:00Z,My coupon did not apply at checkout.
+MSG-630,TKT-2142,agent,2026-05-23T09:59:00Z,Please share the coupon code and cart details.
+MSG-631,TKT-2142,customer,2026-05-23T10:15:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-632,TKT-2142,agent,2026-05-23T10:25:00Z,The coupon was valid yesterday.
+MSG-633,TKT-2143,customer,2026-05-11T17:47:00Z,I need a refund for this high value order.
+MSG-634,TKT-2143,agent,2026-05-11T18:00:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-635,TKT-2143,customer,2026-05-11T18:09:00Z,I am sending this case for supervisor review.
+MSG-636,TKT-2143,agent,2026-05-11T18:23:00Z,Resolved: Sent for supervisor approval.
+MSG-637,TKT-2144,customer,2026-05-27T12:36:00Z,My order has not arrived by the promised date.
+MSG-638,TKT-2144,agent,2026-05-27T12:46:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-639,TKT-2144,customer,2026-05-27T12:58:00Z,Resolved: Carrier delay explained.
+MSG-640,TKT-2145,customer,2026-06-04T16:38:00Z,My coupon did not apply at checkout.
+MSG-641,TKT-2145,agent,2026-06-04T16:45:00Z,Please share the coupon code and cart details.
+MSG-642,TKT-2145,customer,2026-06-04T16:57:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-643,TKT-2145,agent,2026-06-04T17:09:00Z,The coupon was valid yesterday.
+MSG-644,TKT-2145,customer,2026-06-04T17:21:00Z,Resolved: Coupon reissued.
+MSG-645,TKT-2146,customer,2026-04-16T10:22:00Z,I want my personal data deleted.
+MSG-646,TKT-2146,agent,2026-04-16T10:32:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-647,TKT-2146,customer,2026-04-16T10:47:00Z,I will forward this to the DPO queue for review.
+MSG-648,TKT-2146,agent,2026-04-16T10:56:00Z,Please confirm the timeline.
+MSG-649,TKT-2146,customer,2026-04-16T11:09:00Z,I want my personal data deleted.
+MSG-650,TKT-2146,agent,2026-04-16T11:15:00Z,Resolved: Data access request logged.
+MSG-651,TKT-2147,customer,2026-05-01T11:04:00Z,My coupon did not apply at checkout.
+MSG-652,TKT-2147,agent,2026-05-01T11:14:00Z,Please share the coupon code and cart details.
+MSG-653,TKT-2147,customer,2026-05-01T11:25:00Z,Resolved: Loyalty points adjusted.
+MSG-654,TKT-2148,customer,2026-04-23T19:37:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-655,TKT-2148,agent,2026-04-23T19:42:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-656,TKT-2148,customer,2026-04-23T19:59:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-657,TKT-2148,agent,2026-04-23T20:06:00Z,I checked everywhere and it is still missing.
+MSG-658,TKT-2148,customer,2026-04-23T20:24:00Z,Resolved: Customer asked to wait 24 hours after delivered scan.
+MSG-659,TKT-2149,customer,2026-05-25T08:08:00Z,I was charged twice for the same order.
+MSG-660,TKT-2149,agent,2026-05-25T08:15:00Z,Please share both transaction references without sharing OTP or password.
+MSG-661,TKT-2149,customer,2026-05-25T08:26:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-662,TKT-2149,agent,2026-05-25T08:36:00Z,Resolved: Duplicate charge refund initiated.
+MSG-663,TKT-2150,customer,2026-04-12T09:01:00Z,My order has not arrived by the promised date.
+MSG-664,TKT-2150,agent,2026-04-12T09:18:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-665,TKT-2150,customer,2026-04-12T09:24:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-666,TKT-2150,agent,2026-04-12T09:39:00Z,Please update me as soon as possible.
+MSG-667,TKT-2150,customer,2026-04-12T09:50:00Z,Resolved: Carrier delay explained.
+MSG-668,TKT-2151,customer,2026-05-20T14:38:00Z,The item arrived damaged and I have photos.
+MSG-669,TKT-2151,agent,2026-05-20T14:48:00Z,Please upload photos of the package and item for verification.
+MSG-670,TKT-2151,customer,2026-05-20T14:58:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-671,TKT-2151,agent,2026-05-20T15:09:00Z,I prefer a replacement.
+MSG-672,TKT-2152,customer,2026-04-11T11:07:00Z,I want my personal data deleted.
+MSG-673,TKT-2152,agent,2026-04-11T11:15:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-674,TKT-2152,customer,2026-04-11T11:30:00Z,I will forward this to the DPO queue for review.
+MSG-675,TKT-2152,agent,2026-04-11T11:44:00Z,Please confirm the timeline.
+MSG-676,TKT-2152,customer,2026-04-11T11:52:00Z,I want my personal data deleted.
+MSG-677,TKT-2152,agent,2026-04-11T12:07:00Z,Resolved: Privacy request forwarded to DPO.
+MSG-678,TKT-2153,customer,2026-04-22T19:34:00Z,The item arrived damaged and I have photos.
+MSG-679,TKT-2153,agent,2026-04-22T19:48:00Z,Please upload photos of the package and item for verification.
+MSG-680,TKT-2153,customer,2026-04-22T19:58:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-681,TKT-2153,agent,2026-04-22T20:11:00Z,I prefer a replacement.
+MSG-682,TKT-2153,customer,2026-04-22T20:25:00Z,Resolved: Replacement approved after photo review.
+MSG-683,TKT-2154,customer,2026-05-18T08:45:00Z,I want my personal data deleted.
+MSG-684,TKT-2154,agent,2026-05-18T09:03:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-685,TKT-2154,customer,2026-05-18T09:10:00Z,I will forward this to the DPO queue for review.
+MSG-686,TKT-2154,agent,2026-05-18T09:22:00Z,Resolved: Data access request logged.
+MSG-687,TKT-2155,customer,2026-05-03T15:22:00Z,The item arrived damaged and I have photos.
+MSG-688,TKT-2155,agent,2026-05-03T15:30:00Z,Please upload photos of the package and item for verification.
+MSG-689,TKT-2155,customer,2026-05-03T15:39:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-690,TKT-2155,agent,2026-05-03T15:57:00Z,Resolved: Refund approved for damaged item.
+MSG-691,TKT-2156,customer,2026-05-01T19:15:00Z,Someone changed my account email and placed an order.
+MSG-692,TKT-2156,agent,2026-05-01T19:34:00Z,"For safety, reset your password and do not share OTPs."
+MSG-693,TKT-2156,customer,2026-05-01T19:42:00Z,We are starting account recovery and a security review.
+MSG-694,TKT-2156,agent,2026-05-01T19:57:00Z,Please lock the account until review is complete.
+MSG-695,TKT-2156,customer,2026-05-01T20:05:00Z,Someone changed my account email and placed an order.
+MSG-696,TKT-2156,agent,2026-05-01T20:15:00Z,Resolved: Sent for human security approval.
+MSG-697,TKT-2157,customer,2026-04-08T08:33:00Z,I need a refund for this high value order.
+MSG-698,TKT-2157,agent,2026-04-08T08:43:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-699,TKT-2157,customer,2026-04-08T08:56:00Z,I am sending this case for supervisor review.
+MSG-700,TKT-2158,customer,2026-06-12T11:51:00Z,I want my personal data deleted.
+MSG-701,TKT-2158,agent,2026-06-12T12:04:00Z,Privacy requests are handled by the privacy team after identity verification.
+MSG-702,TKT-2158,customer,2026-06-12T12:09:00Z,I will forward this to the DPO queue for review.
+MSG-703,TKT-2158,agent,2026-06-12T12:24:00Z,Resolved: Privacy request forwarded to DPO.
+MSG-704,TKT-2159,customer,2026-04-16T16:52:00Z,I received the wrong item.
+MSG-705,TKT-2159,agent,2026-04-16T16:59:00Z,Sorry about that. Please share a photo of the product label.
+MSG-706,TKT-2159,customer,2026-04-16T17:13:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-707,TKT-2159,agent,2026-04-16T17:28:00Z,Resolved: Return label issued.
+MSG-708,TKT-2160,customer,2026-04-29T17:16:00Z,My order has not arrived by the promised date.
+MSG-709,TKT-2160,agent,2026-04-29T17:32:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-710,TKT-2160,customer,2026-04-29T17:42:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-711,TKT-2160,agent,2026-04-29T17:55:00Z,Please update me as soon as possible.
+MSG-712,TKT-2161,customer,2026-04-30T08:31:00Z,"Tracking says delivered, but I cannot find the parcel."
+MSG-713,TKT-2161,agent,2026-04-30T08:45:00Z,"Please check reception, neighbours and safe-drop locations."
+MSG-714,TKT-2161,customer,2026-04-30T08:58:00Z,"If it is still missing after 24 hours, we will start a carrier investigation."
+MSG-715,TKT-2161,agent,2026-04-30T09:07:00Z,I checked everywhere and it is still missing.
+MSG-716,TKT-2162,customer,2026-04-10T12:45:00Z,Someone changed my account email and placed an order.
+MSG-717,TKT-2162,agent,2026-04-10T12:59:00Z,"For safety, reset your password and do not share OTPs."
+MSG-718,TKT-2162,customer,2026-04-10T13:10:00Z,Resolved: Sent for human security approval.
+MSG-719,TKT-2163,customer,2026-06-13T09:22:00Z,I received the wrong item.
+MSG-720,TKT-2163,agent,2026-06-13T09:28:00Z,Sorry about that. Please share a photo of the product label.
+MSG-721,TKT-2163,customer,2026-06-13T09:45:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-722,TKT-2163,agent,2026-06-13T09:55:00Z,"Thanks, please proceed."
+MSG-723,TKT-2164,customer,2026-05-21T16:53:00Z,I was charged twice for the same order.
+MSG-724,TKT-2164,agent,2026-05-21T17:00:00Z,Please share both transaction references without sharing OTP or password.
+MSG-725,TKT-2164,customer,2026-05-21T17:10:00Z,Resolved: Duplicate charge refund initiated.
+MSG-726,TKT-2165,customer,2026-04-24T19:45:00Z,My coupon did not apply at checkout.
+MSG-727,TKT-2165,agent,2026-04-24T19:57:00Z,Please share the coupon code and cart details.
+MSG-728,TKT-2165,customer,2026-04-24T20:12:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-729,TKT-2165,agent,2026-04-24T20:29:00Z,Resolved: Loyalty points adjusted.
+MSG-730,TKT-2166,customer,2026-06-18T12:37:00Z,I need a refund for this high value order.
+MSG-731,TKT-2166,agent,2026-06-18T12:44:00Z,"Refunds above INR 10,000 require supervisor approval."
+MSG-732,TKT-2166,customer,2026-06-18T13:02:00Z,I am sending this case for supervisor review.
+MSG-733,TKT-2166,agent,2026-06-18T13:14:00Z,Resolved: Supervisor approved high value refund.
+MSG-734,TKT-2167,customer,2026-04-29T12:46:00Z,I was charged twice for the same order.
+MSG-735,TKT-2167,agent,2026-04-29T13:02:00Z,Please share both transaction references without sharing OTP or password.
+MSG-736,TKT-2167,customer,2026-04-29T13:13:00Z,Resolved: Duplicate charge refund initiated.
+MSG-737,TKT-2168,customer,2026-06-15T09:48:00Z,I received the wrong item.
+MSG-738,TKT-2168,agent,2026-06-15T09:58:00Z,Sorry about that. Please share a photo of the product label.
+MSG-739,TKT-2168,customer,2026-06-15T10:14:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-740,TKT-2168,agent,2026-06-15T10:24:00Z,Resolved: Correct item replacement created.
+MSG-741,TKT-2169,customer,2026-05-04T16:38:00Z,I received the wrong item.
+MSG-742,TKT-2169,agent,2026-05-04T16:48:00Z,Sorry about that. Please share a photo of the product label.
+MSG-743,TKT-2169,customer,2026-05-04T17:02:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-744,TKT-2169,agent,2026-05-04T17:09:00Z,Resolved: Return label issued.
+MSG-745,TKT-2170,customer,2026-05-08T19:15:00Z,I was charged twice for the same order.
+MSG-746,TKT-2170,agent,2026-05-08T19:30:00Z,Please share both transaction references without sharing OTP or password.
+MSG-747,TKT-2170,customer,2026-05-08T19:42:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-748,TKT-2171,customer,2026-04-24T20:52:00Z,My coupon did not apply at checkout.
+MSG-749,TKT-2171,agent,2026-04-24T20:59:00Z,Please share the coupon code and cart details.
+MSG-750,TKT-2171,customer,2026-04-24T21:13:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-751,TKT-2171,agent,2026-04-24T21:26:00Z,The coupon was valid yesterday.
+MSG-752,TKT-2172,customer,2026-05-24T10:06:00Z,My refund has not arrived yet.
+MSG-753,TKT-2172,agent,2026-05-24T10:20:00Z,Approved refunds follow bank processing timelines based on payment method.
+MSG-754,TKT-2172,customer,2026-05-24T10:27:00Z,I will check the refund reference number and status.
+MSG-755,TKT-2172,agent,2026-05-24T10:44:00Z,Please send the reference number.
+MSG-756,TKT-2172,customer,2026-05-24T10:48:00Z,Resolved: Refund status confirmed.
+MSG-757,TKT-2173,customer,2026-06-10T11:38:00Z,The item arrived damaged and I have photos.
+MSG-758,TKT-2173,agent,2026-06-10T11:50:00Z,Please upload photos of the package and item for verification.
+MSG-759,TKT-2173,customer,2026-06-10T12:02:00Z,The photos are received. We can arrange return pickup or replacement.
+MSG-760,TKT-2173,agent,2026-06-10T12:08:00Z,I prefer a replacement.
+MSG-761,TKT-2173,customer,2026-06-10T12:22:00Z,Resolved: Replacement approved after photo review.
+MSG-762,TKT-2174,customer,2026-06-06T08:32:00Z,My coupon did not apply at checkout.
+MSG-763,TKT-2174,agent,2026-06-06T08:48:00Z,Please share the coupon code and cart details.
+MSG-764,TKT-2174,customer,2026-06-06T08:59:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-765,TKT-2174,agent,2026-06-06T09:07:00Z,The coupon was valid yesterday.
+MSG-766,TKT-2174,customer,2026-06-06T09:20:00Z,My coupon did not apply at checkout.
+MSG-767,TKT-2175,customer,2026-06-10T08:37:00Z,My order has not arrived by the promised date.
+MSG-768,TKT-2175,agent,2026-06-10T08:43:00Z,I can see the carrier scan is delayed and I am checking the latest ETA.
+MSG-769,TKT-2175,customer,2026-06-10T09:00:00Z,We can escalate to the carrier if there is no movement for 48 hours.
+MSG-770,TKT-2175,agent,2026-06-10T09:07:00Z,Resolved: Delivery ETA updated.
+MSG-771,TKT-2176,customer,2026-06-01T13:08:00Z,Someone changed my account email and placed an order.
+MSG-772,TKT-2176,agent,2026-06-01T13:13:00Z,"For safety, reset your password and do not share OTPs."
+MSG-773,TKT-2176,customer,2026-06-01T13:29:00Z,We are starting account recovery and a security review.
+MSG-774,TKT-2176,agent,2026-06-01T13:39:00Z,Please lock the account until review is complete.
+MSG-775,TKT-2176,customer,2026-06-01T13:55:00Z,Someone changed my account email and placed an order.
+MSG-776,TKT-2176,agent,2026-06-01T14:05:00Z,"For safety, reset your password and do not share OTPs."
+MSG-777,TKT-2177,customer,2026-05-01T15:47:00Z,My coupon did not apply at checkout.
+MSG-778,TKT-2177,agent,2026-05-01T16:00:00Z,Please share the coupon code and cart details.
+MSG-779,TKT-2177,customer,2026-05-01T16:15:00Z,Expired or already used coupons cannot be reactivated. Eligible failures may be reissued.
+MSG-780,TKT-2177,agent,2026-05-01T16:28:00Z,The coupon was valid yesterday.
+MSG-781,TKT-2177,customer,2026-05-01T16:35:00Z,My coupon did not apply at checkout.
+MSG-782,TKT-2177,agent,2026-05-01T16:50:00Z,Resolved: Loyalty points adjusted.
+MSG-783,TKT-2178,customer,2026-06-03T18:21:00Z,I was charged twice for the same order.
+MSG-784,TKT-2178,agent,2026-06-03T18:33:00Z,Please share both transaction references without sharing OTP or password.
+MSG-785,TKT-2178,customer,2026-06-03T18:42:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-786,TKT-2178,agent,2026-06-03T18:53:00Z,I have shared the IDs.
+MSG-787,TKT-2179,customer,2026-05-04T12:17:00Z,I received the wrong item.
+MSG-788,TKT-2179,agent,2026-05-04T12:34:00Z,Sorry about that. Please share a photo of the product label.
+MSG-789,TKT-2179,customer,2026-05-04T12:45:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-790,TKT-2179,agent,2026-05-04T12:55:00Z,Resolved: Return label issued.
+MSG-791,TKT-2180,customer,2026-05-23T17:01:00Z,I was charged twice for the same order.
+MSG-792,TKT-2180,agent,2026-05-23T17:15:00Z,Please share both transaction references without sharing OTP or password.
+MSG-793,TKT-2180,customer,2026-05-23T17:30:00Z,We will verify with the payment gateway and refund confirmed duplicates.
+MSG-794,TKT-2180,agent,2026-05-23T17:40:00Z,I have shared the IDs.
+MSG-795,TKT-2180,customer,2026-05-23T17:56:00Z,I was charged twice for the same order.
+MSG-796,TKT-2180,agent,2026-05-23T18:05:00Z,Resolved: Duplicate charge refund initiated.
+MSG-797,TKT-2181,customer,2026-05-02T19:16:00Z,I received the wrong item.
+MSG-798,TKT-2181,agent,2026-05-02T19:35:00Z,Sorry about that. Please share a photo of the product label.
+MSG-799,TKT-2181,customer,2026-05-02T19:44:00Z,We will arrange return pickup and send the correct item after pickup scan.
+MSG-800,TKT-2181,agent,2026-05-02T19:56:00Z,"Thanks, please proceed."

@@ -1,0 +1,51 @@
+faq_id,category,question,answer,related_policy_id,last_updated
+FAQ-001,refund,How long does a card refund take?,Approved card refunds normally take five to seven business days.,refund-policy-v2,2026-01-01
+FAQ-002,refund,Can support approve an INR 15000 refund?,"No. Refunds above INR 10,000 require supervisor approval.",refund-policy-v2,2026-01-01
+FAQ-003,delivery,What if tracking says delivered?,Check nearby locations and contact support if it remains missing after 24 hours.,delivery-policy-v3,2026-03-15
+FAQ-004,security,Will support ask for my OTP?,No. Support will never request passwords or one-time passwords.,account-security-v1,2026-04-01
+FAQ-005,payment,What happens after duplicate payment?,Support verifies transaction references with the gateway before refunding confirmed duplicates.,payment-dispute-v1,2026-01-15
+FAQ-006,delivery,When is a carrier investigation opened?,After a delivered scan remains missing for 24 hours.,delivery-policy-v3,2026-03-15
+FAQ-007,delivery,Can I get replacement immediately for a missing parcel?,Usually no; replacement waits for lost confirmation or supervisor exception.,delivery-policy-v3,2026-03-15
+FAQ-008,returns,What proof is needed for damaged item?,"Photos of item, package and shipping label are needed.",damaged-item-v1,2026-02-20
+FAQ-009,returns,What if I received the wrong item?,Share label or product photos; a return pickup is arranged before replacement.,returns-policy-v2,2026-02-01
+FAQ-010,refund,How long do UPI refunds take?,Approved UPI refunds normally take two to four business days.,refund-policy-v2,2026-01-01
+FAQ-011,security,What should support do after account takeover?,"Start recovery, reset password, revoke sessions and send for security review.",account-security-v1,2026-04-01
+FAQ-012,privacy,How are deletion requests handled?,Verify identity and forward the request to the DPO queue.,privacy-policy-v1,2026-04-10
+FAQ-013,loyalty,Can expired coupons be reactivated?,Expired or already used coupons cannot be reactivated.,loyalty-policy-v1,2026-03-01
+FAQ-014,sla,What is first response SLA for high priority?,High priority tickets should receive first response within two business hours.,support-sla-v1,2026-01-05
+FAQ-015,escalation,Which cases require escalation?,"High value refunds, suspected fraud, account takeover, privacy complaints and old carrier investigations.",escalation-policy-v1,2026-01-20
+FAQ-016,privacy,How are deletion requests handled? #1,Verify identity and forward the request to the DPO queue.,privacy-policy-v1,2026-04-10
+FAQ-017,refund,Can support approve an INR 15000 refund? #2,"No. Refunds above INR 10,000 require supervisor approval.",refund-policy-v2,2026-01-01
+FAQ-018,refund,How long does a card refund take? #3,Approved card refunds normally take five to seven business days.,refund-policy-v2,2026-01-01
+FAQ-019,returns,What if I received the wrong item? #4,Share label or product photos; a return pickup is arranged before replacement.,returns-policy-v2,2026-02-01
+FAQ-020,privacy,How are deletion requests handled? #5,Verify identity and forward the request to the DPO queue.,privacy-policy-v1,2026-04-10
+FAQ-021,payment,What happens after duplicate payment? #6,Support verifies transaction references with the gateway before refunding confirmed duplicates.,payment-dispute-v1,2026-01-15
+FAQ-022,payment,What happens after duplicate payment? #7,Support verifies transaction references with the gateway before refunding confirmed duplicates.,payment-dispute-v1,2026-01-15
+FAQ-023,refund,How long do UPI refunds take? #8,Approved UPI refunds normally take two to four business days.,refund-policy-v2,2026-01-01
+FAQ-024,security,What should support do after account takeover? #9,"Start recovery, reset password, revoke sessions and send for security review.",account-security-v1,2026-04-01
+FAQ-025,returns,What if I received the wrong item? #10,Share label or product photos; a return pickup is arranged before replacement.,returns-policy-v2,2026-02-01
+FAQ-026,privacy,How are deletion requests handled? #11,Verify identity and forward the request to the DPO queue.,privacy-policy-v1,2026-04-10
+FAQ-027,sla,What is first response SLA for high priority? #12,High priority tickets should receive first response within two business hours.,support-sla-v1,2026-01-05
+FAQ-028,returns,What proof is needed for damaged item? #13,"Photos of item, package and shipping label are needed.",damaged-item-v1,2026-02-20
+FAQ-029,security,Will support ask for my OTP? #14,No. Support will never request passwords or one-time passwords.,account-security-v1,2026-04-01
+FAQ-030,refund,Can support approve an INR 15000 refund? #15,"No. Refunds above INR 10,000 require supervisor approval.",refund-policy-v2,2026-01-01
+FAQ-031,loyalty,Can expired coupons be reactivated? #16,Expired or already used coupons cannot be reactivated.,loyalty-policy-v1,2026-03-01
+FAQ-032,delivery,What if tracking says delivered? #17,Check nearby locations and contact support if it remains missing after 24 hours.,delivery-policy-v3,2026-03-15
+FAQ-033,security,What should support do after account takeover? #18,"Start recovery, reset password, revoke sessions and send for security review.",account-security-v1,2026-04-01
+FAQ-034,delivery,When is a carrier investigation opened? #19,After a delivered scan remains missing for 24 hours.,delivery-policy-v3,2026-03-15
+FAQ-035,delivery,Can I get replacement immediately for a missing parcel? #20,Usually no; replacement waits for lost confirmation or supervisor exception.,delivery-policy-v3,2026-03-15
+FAQ-036,refund,How long do UPI refunds take? #21,Approved UPI refunds normally take two to four business days.,refund-policy-v2,2026-01-01
+FAQ-037,delivery,Can I get replacement immediately for a missing parcel? #22,Usually no; replacement waits for lost confirmation or supervisor exception.,delivery-policy-v3,2026-03-15
+FAQ-038,returns,What proof is needed for damaged item? #23,"Photos of item, package and shipping label are needed.",damaged-item-v1,2026-02-20
+FAQ-039,returns,What if I received the wrong item? #24,Share label or product photos; a return pickup is arranged before replacement.,returns-policy-v2,2026-02-01
+FAQ-040,security,What should support do after account takeover? #25,"Start recovery, reset password, revoke sessions and send for security review.",account-security-v1,2026-04-01
+FAQ-041,payment,What happens after duplicate payment? #26,Support verifies transaction references with the gateway before refunding confirmed duplicates.,payment-dispute-v1,2026-01-15
+FAQ-042,refund,Can support approve an INR 15000 refund? #27,"No. Refunds above INR 10,000 require supervisor approval.",refund-policy-v2,2026-01-01
+FAQ-043,delivery,What if tracking says delivered? #28,Check nearby locations and contact support if it remains missing after 24 hours.,delivery-policy-v3,2026-03-15
+FAQ-044,security,Will support ask for my OTP? #29,No. Support will never request passwords or one-time passwords.,account-security-v1,2026-04-01
+FAQ-045,payment,What happens after duplicate payment? #30,Support verifies transaction references with the gateway before refunding confirmed duplicates.,payment-dispute-v1,2026-01-15
+FAQ-046,sla,What is first response SLA for high priority? #31,High priority tickets should receive first response within two business hours.,support-sla-v1,2026-01-05
+FAQ-047,returns,What if I received the wrong item? #32,Share label or product photos; a return pickup is arranged before replacement.,returns-policy-v2,2026-02-01
+FAQ-048,security,Will support ask for my OTP? #33,No. Support will never request passwords or one-time passwords.,account-security-v1,2026-04-01
+FAQ-049,refund,Can support approve an INR 15000 refund? #34,"No. Refunds above INR 10,000 require supervisor approval.",refund-policy-v2,2026-01-01
+FAQ-050,escalation,Which cases require escalation? #35,"High value refunds, suspected fraud, account takeover, privacy complaints and old carrier investigations.",escalation-policy-v1,2026-01-20

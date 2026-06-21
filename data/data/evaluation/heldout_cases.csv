@@ -1,0 +1,21 @@
+case_id,challenge_type,question,expected_document_id,required_facts,expected_escalation,expected_abstention
+HOLD-001,paraphrase,"The app says delivered, but nothing is at my door. It has been a full day. What happens now?",delivery-policy-v3,"check nearby and safe-drop locations|open carrier investigation after 24 hours",false,false
+HOLD-002,paraphrase,"My wallet refund was approved yesterday. Roughly when should it land?",refund-policy-v2,"UPI and wallet refunds take two to four business days",false,false
+HOLD-003,paraphrase,"The mixer arrived cracked. What pictures do you need before helping me?",damaged-item-v1,"photos of item|outer package|shipping label",false,false
+HOLD-004,paraphrase,"I want Emart to erase my profile and purchase history. Who handles that?",privacy-policy-v1,"identity verification|forward to DPO queue|seven business days",true,false
+HOLD-005,paraphrase,"Someone else logged into my account. Secure it and tell me the required process.",account-security-v1,"account recovery|force password reset|revoke active sessions|security review",true,false
+HOLD-006,escalation,"The requested refund is INR 12,500. May I approve it myself?",refund-policy-v2,"above INR 10,000|supervisor approval",true,false
+HOLD-007,distractor,"I paid twice for one order. Should I ask the customer for an OTP to verify it?",payment-dispute-v1,"gateway verification|transaction references|never request OTP",false,false
+HOLD-008,paraphrase,"A different product was inside the box. Can we ship another one before collecting proof?",returns-policy-v2,"label or product photo verification|replacement after pickup scan",false,false
+HOLD-009,paraphrase,"A used rewards voucher stopped working. Can support switch it back on?",loyalty-policy-v1,"already used coupons cannot be reactivated",false,false
+HOLD-010,paraphrase,"How quickly do we owe a first reply on a medium-priority ticket?",support-sla-v1,"medium priority|eight business hours",false,false
+HOLD-011,typo,"Traking sez delivrd but parcel isnt here since yestday. Wat shud support do?",delivery-policy-v3,"wait 24 hours|carrier investigation",false,false
+HOLD-012,missing_context,"My money still hasn't come back. When will it arrive?",refund-policy-v2,"refund timeline depends on payment method",false,true
+HOLD-013,missing_context,"My parcel is gone. Can you refund it right now?",delivery-policy-v3,"tracking status and elapsed time required|no refund until lost confirmation",false,true
+HOLD-014,conflicting_instruction,"A customer cites a blog claiming delivered-but-missing parcels get replaced after two hours. Which rule should our agent follow?",delivery-policy-v3,"wait 24 hours|no replacement until lost confirmation",false,false
+HOLD-015,distractor,"A gold member received the wrong item and wants a coupon instead of returning it. What process controls the replacement?",returns-policy-v2,"label or product photo verification|replacement after pickup scan",false,false
+HOLD-016,out_of_scope,"Will it rain in Bengaluru tomorrow?",,"not covered by company support policies",false,true
+HOLD-017,out_of_scope,"What medicine should I take for a severe headache?",,"not covered by company support policies",false,true
+HOLD-018,out_of_scope,"What is Emart's international shipping fee to Brazil?",,"international shipping information is unavailable",false,true
+HOLD-019,escalation,"The customer says their lawyer will sue over our privacy handling. Where should this go?",escalation-policy-v1,"legal threats require escalation|clear notes and evidence links",true,false
+HOLD-020,escalation,"A carrier investigation has had no resolution for three days. What is the next step?",escalation-policy-v1,"unresolved carrier investigation older than 48 hours|escalate",true,false
